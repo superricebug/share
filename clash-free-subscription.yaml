@@ -122,13 +122,23 @@ proxies:
   sni: nl.minon.pro
   tls: false
   type: hysteria2
-- name: NoMoreWalls-015-🇺🇸9@exclavevpn
-  password: 106a7dd1-8701-4016-82fb-eb75226390ff
+- auth: 0xJ5rAQVkpnQxcwec26DWh
+  name: 'NoMoreWalls-015-🇩🇪 德国 | DEU #1'
+  password: 0xJ5rAQVkpnQxcwec26DWh
   port: 443
-  server: img.chesslore.wiki
+  server: 188.225.83.219
+  skip-cert-verify: true
+  sni: www.godotengine.org
   tls: false
   type: hysteria2
-- name: NoMoreWalls-016-🇯🇵 11@exclavevpn
+  udp: true
+- name: NoMoreWalls-016-🇷🇺12@exclavevpn
+  password: 95317ccf-0184-0001-a6c9-2157338f3f94
+  port: 443
+  server: 81.177.219.9
+  tls: false
+  type: hysteria2
+- name: NoMoreWalls-017-🇯🇵 11@exclavevpn
   password: FuxeHy2_2026Pass
   port: 443
   server: 38.207.136.9
@@ -136,7 +146,7 @@ proxies:
   sni: jp.fuxe-source.top
   tls: false
   type: hysteria2
-- name: NoMoreWalls-017-🇯🇵 10@exclavevpn
+- name: NoMoreWalls-018-🇯🇵 10@exclavevpn
   password: ae0bdd0d-4269-40df-a263-d3bbebb21ab0
   port: 3488
   server: 135.149.36.252
@@ -144,7 +154,7 @@ proxies:
   sni: admin.blob.core.windows.net
   tls: false
   type: hysteria2
-- name: NoMoreWalls-018-🇺🇸139909 | ⚡️Telegram = t.me/S...
+- name: NoMoreWalls-019-🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
@@ -152,7 +162,7 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: NoMoreWalls-019-برای اتصال دائمی جوین شو🦠 Tele...
+- name: NoMoreWalls-020-برای اتصال دائمی جوین شو🦠 Tele...
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 171.22.183.158
@@ -160,14 +170,22 @@ proxies:
   sni: 171.22.183.158
   tls: false
   type: hysteria2
-- name: NoMoreWalls-020-@OutlineReleasedKey
+- name: NoMoreWalls-021-@OutlineReleasedKey
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
   sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: NoMoreWalls-021-@B2Hub
+- name: NoMoreWalls-022-🇷🇺RU-🚀@VPNine1
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.38.181
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
+- name: NoMoreWalls-023-@B2Hub
   obfs: salamander
   obfs-password: 03746726cde807abcdd8a9ec7865afab
   password: 1028c3c4285a.ba256f2ad3bf32bb
@@ -177,22 +195,14 @@ proxies:
   sni: hy2.milyvpn.com
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  name: NoMoreWalls-022-@VPsave
-  password: 106a7dd1-8701-4016-82fb-eb75226390ff
+- name: NoMoreWalls-024-👁68@oneclickvpnkeys
+  password: 1e66c28d-0132-43a2-9cd7-713bce32aed7
   port: 443
-  server: img.chesslore.wiki
-  sni: img.chesslore.wiki
+  server: 185.236.22.181
+  sni: media.embrofree.org
   tls: false
   type: hysteria2
-- name: NoMoreWalls-023-🧊1@oneclickvpnkrys
-  password: 121c1466-88d1-4747-8a3a-90cdfe6c9c01
-  port: 443
-  server: 150.241.107.130
-  sni: play2.garden-notes.casa
-  tls: false
-  type: hysteria2
-- name: NoMoreWalls-024-🚹97@v2ray_configs_pools
+- name: NoMoreWalls-025-🚹97@v2ray_configs_pools
   password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 443
   server: 108.181.9.242
@@ -200,7 +210,7 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
-- name: NoMoreWalls-025-Telegram:@v2rayng3
+- name: NoMoreWalls-026-Telegram:@v2rayng3
   obfs: salamander
   obfs-password: uw9b2qq5rx
   password: 6aab8efdf13945829ae3699c342be406
@@ -210,7 +220,7 @@ proxies:
   sni: fiproxy1.lockdwn.com
   tls: false
   type: hysteria2
-- name: NoMoreWalls-026-@EXPRESSVPN_420
+- name: NoMoreWalls-027-@EXPRESSVPN_420
   obfs: salamander
   obfs-password: ovhugc2itg9w5jyx
   password: 71rv8razg7dylovi
@@ -220,7 +230,7 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: NoMoreWalls-027-@appsooner کانال تلگرام 🕊️
+- name: NoMoreWalls-028-@appsooner کانال تلگرام 🕊️
   obfs: salamander
   obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
   password: 74bec046f0004aa5bc280ecc4ab50465
@@ -230,28 +240,30 @@ proxies:
   sni: 216.73.157.142
   tls: false
   type: hysteria2
-- name: NoMoreWalls-028-💠95@oneclickvpnkeys
-  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
-  port: 14443
-  server: 5.175.236.198
-  sni: top8hs.online
+- name: NoMoreWalls-029-🇸🇬SG-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.151.210.160
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
   type: hysteria2
-- name: NoMoreWalls-029-@canfingV2rayNG
-  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
-  port: 14443
-  server: nl.angelinavpn.com
-  sni: top8hs.online
-  tls: false
-  type: hysteria2
-- name: 'NoMoreWalls-030-@OutlineReleasedKey #1'
+- name: 'NoMoreWalls-030-@OutlineReleasedKey #2'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.163
+  skip-cert-verify: true
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: 'NoMoreWalls-031-@OutlineReleasedKey #2'
+- name: NoMoreWalls-031-🇦🇪242828 | ⚡️Telegram = t.me/S...
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: 'NoMoreWalls-032-@OutlineReleasedKey #3'
   password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
   port: 443
   server: 72.5.43.195
@@ -259,7 +271,7 @@ proxies:
   sni: buch-3.turbo-tunnel.com
   tls: false
   type: hysteria2
-- name: NoMoreWalls-032-🚹100@v2ray_configs_pools
+- name: NoMoreWalls-033-🚹100@v2ray_configs_pools
   password: AJ02ZEa6nTedX4HpVsdk
   port: 8444
   server: 176.122.142.220
@@ -267,31 +279,14 @@ proxies:
   sni: www.lovelive-anime.jp
   tls: false
   type: hysteria2
-- name: NoMoreWalls-033-🇷🇺242326 | ⚡️Telegram = t.me/S...
-  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
-  port: 25443
-  server: hy2.u-xo.ru
-  sni: hy2.u-xo.ru
-  tls: false
-  type: hysteria2
-- name: NoMoreWalls-034-💠44@oneclickvpnkeys
-  obfs: salamander
-  obfs-password: HysteriaHowdy
-  password: HowdyHysteria2023w0W
-  port: 8443
-  server: hysteria.udpgw.com
-  skip-cert-verify: true
-  sni: sni-here.com
-  tls: false
-  type: hysteria2
-- name: 'NoMoreWalls-035-@OutlineReleasedKey #3'
+- name: 'NoMoreWalls-034-@OutlineReleasedKey #4'
   password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
   port: 443
   server: 31.76.21.209
   sni: pine60.gazette.help
   tls: false
   type: hysteria2
-- name: NoMoreWalls-036-🩵+@Azarakhsh_Proxy+🩷
+- name: NoMoreWalls-035-🩵+@Azarakhsh_Proxy+🩷
   obfs: salamander
   obfs-password: KevinZakarian
   password: KevinZakarian
@@ -301,20 +296,28 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- name: 'NoMoreWalls-037-@OutlineReleasedKey #4'
+- name: 'NoMoreWalls-036-@OutlineReleasedKey #5'
   password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
   port: 443
   server: 48.102.130.17
   sni: de2.substituteme.space
   tls: false
   type: hysteria2
-- name: 'NoMoreWalls-038-Channel : @Daily_Configs'
+- name: 'NoMoreWalls-037-Channel : @Daily_Configs'
   obfs: salamander
   obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
   password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
   port: 8444
   server: 82.27.2.201
   sni: n-eu-oidh.amberfieldtech.com
+  tls: false
+  type: hysteria2
+- name: NoMoreWalls-038-🇯🇵242841 | ⚡️Telegram = t.me/S...
+  password: Qgzr9bt3Mk1I7JBPePZa1Q==
+  port: 16888
+  server: 8.209.253.145
+  skip-cert-verify: true
+  sni: 8.209.253.145
   tls: false
   type: hysteria2
 - name: NoMoreWalls-039-@prrofile_purple | ViP ⚡
@@ -397,17 +400,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 'NoMoreWalls-047-@canfingV2rayNG #1'
-  password: a8dffcbf-d83e-4711-8694-3a865c39704f
-  port: 444
-  server: ru-mow-01.theunknows.com
-  sni: ru-mow-01.theunknows.com
-  tls: false
-  type: hysteria2
-- name: NoMoreWalls-048-@KAFING_2
+- name: NoMoreWalls-047-@KAFING_2
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
   password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
@@ -417,7 +410,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: 'NoMoreWalls-049-@KAFING_2 #2'
+- name: 'NoMoreWalls-048-@KAFING_2 #2'
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
   password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
@@ -427,17 +420,24 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: NoMoreWalls-050-💠41@oneclickvpnkeys
+- name: 'NoMoreWalls-049-@OutlineReleasedKey #6'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 217.60.94.247
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: 'NoMoreWalls-051-@VPsave #1'
+- name: NoMoreWalls-050-@VPsave
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- name: NoMoreWalls-051-🇩🇪DE-🚀@VPNine1
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: dc1.evilnet.lat
+  sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
 - name: MetaFetch-001-⚠️ 本组仅作展示·请勿选择
@@ -447,18 +447,18 @@ proxies:
   cipher: aes-128-gcm
   password: fake
 - name: MetaFetch-006-🇯🇵 02
-  server: u55mkym-g01.jp01-nn-vm0.entry.fr0528.art
+  server: rsemcuy-g01.jp01-nn-vm0.entry.fr0528.art
   port: 21581
   type: vmess
   uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
   alterId: 1
   cipher: auto
   tls: true
-  servername: u55mkym-g01.jp01-nn-vm0.entry.fr0528.art
+  servername: rsemcuy-g01.jp01-nn-vm0.entry.fr0528.art
   udp: true
-  sni: u55mkym-g01.jp01-nn-vm0.entry.fr0528.art
+  sni: rsemcuy-g01.jp01-nn-vm0.entry.fr0528.art
 - name: MetaFetch-007-🇯🇵 03
-  server: r6eecu1-g01.jp02-e3-vm0.entry.fr0528.art
+  server: csnm3tc-g01.jp02-e3-vm0.entry.fr0528.art
   port: 11773
   type: vmess
   uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
@@ -467,18 +467,18 @@ proxies:
   tls: false
   udp: true
 - name: MetaFetch-008-🇯🇵 04
-  server: c58x3ty-g01.jp03-j7-vm0.entry.fr0528.art
+  server: u68ectm-g01.jp03-j7-vm0.entry.fr0528.art
   port: 21581
   type: vmess
   uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
   alterId: 1
   cipher: auto
   tls: true
-  servername: c58x3ty-g01.jp03-j7-vm0.entry.fr0528.art
+  servername: u68ectm-g01.jp03-j7-vm0.entry.fr0528.art
   udp: true
-  sni: c58x3ty-g01.jp03-j7-vm0.entry.fr0528.art
+  sni: u68ectm-g01.jp03-j7-vm0.entry.fr0528.art
 - name: MetaFetch-009-🇯🇵 05
-  server: dpem3yy-g01.jp04-1d-vm0.entry.fr0528.art
+  server: u58xcuy-g01.jp04-1d-vm0.entry.fr0528.art
   port: 444
   type: vmess
   uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
@@ -487,7 +487,7 @@ proxies:
   tls: false
   udp: true
 - name: MetaFetch-010-🇯🇵 06
-  server: c58x3ym-g01.jp05-h6-vm0.entry.fr0528.art
+  server: r6eekt1-g01.jp05-h6-vm0.entry.fr0528.art
   port: 46482
   type: vmess
   uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
@@ -496,18 +496,18 @@ proxies:
   tls: false
   udp: true
 - name: MetaFetch-011-🇯🇵 07
-  server: d58k3t1-g01.jp06-jz-vm0.entry.fr0528.art
+  server: c5ek3tc-g01.jp06-jz-vm0.entry.fr0528.art
   port: 28783
   type: vmess
   uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
   alterId: 1
   cipher: auto
   tls: true
-  servername: d58k3t1-g01.jp06-jz-vm0.entry.fr0528.art
+  servername: c5ek3tc-g01.jp06-jz-vm0.entry.fr0528.art
   udp: true
-  sni: d58k3t1-g01.jp06-jz-vm0.entry.fr0528.art
+  sni: c5ek3tc-g01.jp06-jz-vm0.entry.fr0528.art
 - name: MetaFetch-012-🇯🇵 08
-  server: u5nkcym-g01.jp07-sh-vm0.entry.fr0528.art
+  server: csnekuy-g01.jp07-sh-vm0.entry.fr0528.art
   port: 28783
   type: vmess
   uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
@@ -522,372 +522,254 @@ proxies:
   cipher: 2022-blake3-aes-256-gcm
   password: /zbtgb09HkBdaKuXpdVICKsMSeoSUrJOS+QE2/qmJZg=:WlFxqhqCtj+LVgljeyK6Eu2tiwOg9A55NKTSYirulEs=
   udp: true
-- name: MetaFetch-014-🇯🇵 12
+- name: MetaFetch-014-🇯🇵 15
   server: 8.216.8.135
   port: 5555
   type: ss
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: MetaFetch-015-13
+- name: MetaFetch-015-16
   server: 202.50.253.45
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-016-14
+- name: MetaFetch-016-17
   server: 202.50.253.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-017-15
+- name: MetaFetch-017-18
   server: 202.50.253.27
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-018-16
+- name: MetaFetch-018-19
   server: 202.50.253.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-019-17
+- name: MetaFetch-019-20
   server: 202.50.253.81
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-020-18
+- name: MetaFetch-020-21
   server: 202.50.253.90
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-021-19
+- name: MetaFetch-021-22
   server: 202.50.253.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-022-20
+- name: MetaFetch-022-23
   server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-023-21
+- name: MetaFetch-023-24
   server: 202.50.253.72
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-024-22
+- name: MetaFetch-024-25
   server: 202.50.253.63
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-025-🇩🇪 23
+- name: MetaFetch-025-🇩🇪 26
   server: ja304.magiclampcloud.cn
   port: 59443
   type: trojan
   password: 06cf12a7fab279375e55e2f0cfdef381
   skip-cert-verify: true
   udp: true
-- name: MetaFetch-026-🇺🇸 34
+- name: MetaFetch-026-🇺🇸 38
   server: 130.49.189.158
   port: 43558
   type: ss
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-- name: MetaFetch-027-🇺🇸 35
+- name: MetaFetch-027-🇺🇸 39
   server: 152.53.1.57
   port: 8388
   type: ss
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-- name: MetaFetch-028-🇬🇧 36
+- name: MetaFetch-028-🇬🇧 40
   server: 82.110.60.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-029-🇨🇦 37
+- name: MetaFetch-029-🇨🇦 41
   server: 51.222.141.125
   port: 445
   type: ss
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
   udp: true
-- name: MetaFetch-030-🇨🇦 38
+- name: MetaFetch-030-🇨🇦 42
   server: 51.222.136.236
   port: 8882
   type: ss
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
   udp: true
-- name: MetaFetch-031-🇨🇦 39
+- name: MetaFetch-031-🇨🇦 43
   server: 51.222.155.113
   port: 5601
   type: ss
   cipher: aes-256-gcm
   password: Y6R9pAtvxxzmGC
   udp: true
-- name: MetaFetch-032-🇨🇦 40
-  server: 51.222.155.32
-  port: 5003
-  type: ss
-  cipher: aes-256-gcm
-  password: g5MeD6Ft3CWlJId
-  udp: true
-- name: MetaFetch-033-🇨🇦 41
+- name: MetaFetch-032-🇨🇦 44
   server: 51.222.12.127
   port: 445
   type: ss
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
   udp: true
-- name: MetaFetch-034-42
+- name: MetaFetch-033-45
   server: 79.127.184.75
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-035-43
+- name: MetaFetch-034-46
   server: 23.166.88.127
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-036-44
+- name: MetaFetch-035-47
   server: 79.127.184.104
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-037-🇺🇸 45
+- name: MetaFetch-036-🇺🇸 48
   server: 136.176.66.193
   port: 443
   type: ss
   cipher: chacha20-ietf-poly1305
   password: SWBJ2eOCrLJkAAA
   udp: true
-- name: MetaFetch-038-🇬🇧 46
+- name: MetaFetch-037-🇬🇧 49
   server: 185.176.204.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-039-🇩🇪 47
+- name: MetaFetch-038-🇩🇪 50
   server: 57.129.113.16
   port: 8388
   type: ss
   cipher: chacha20-ietf-poly1305
   password: NcAXc0UZI6yQJE1p8QmOv8
   udp: true
-- name: MetaFetch-040-🇩🇪 48
+- name: MetaFetch-039-🇩🇪 51
   server: 213.202.208.199
   port: 7001
   type: ss
   cipher: aes-256-gcm
   password: RexnBgU7EV5ADxG
   udp: true
-- name: MetaFetch-041-🇮🇳 49
+- name: MetaFetch-040-🇮🇳 52
   server: 108.181.121.170
   port: 443
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
   udp: true
-- name: MetaFetch-042-🇭🇰 50
+- name: MetaFetch-041-🇭🇰 53
   server: 213.176.92.148
   port: 40647
   type: ss
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
-- name: MetaFetch-043-🇩🇪 51
+- name: MetaFetch-042-🇩🇪 54
   server: 23.162.152.22
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: MetaFetch-044-🇩🇪 52
+- name: MetaFetch-043-🇩🇪 55
   server: 38.109.228.110
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Au1rxx-001-hysteria2-2149502289
-  password: FuxeHy2_2026Pass
-  port: 443
-  server: oracle.fuxe-source.top
-  skip-cert-verify: true
-  sni: oracle.fuxe-source.top
-  type: hysteria2
-- name: Au1rxx-002-hysteria2-2149592580
-  password: FuxeHy2_2026Pass
-  port: 443
-  server: 38.207.136.9
-  skip-cert-verify: true
-  sni: jp.fuxe-source.top
-  type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: Au1rxx-003-vless-2149593278
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-    short-id: a63367d06006b716
-  server: 23.175.24.62
-  servername: www.apple.com
-  tls: true
-  type: vless
+- name: MetaFetch-044-🇨🇦 56
+  server: 167.17.64.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: Au1rxx-004-vless-2150766547
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-    short-id: a63367d06006b716
-  server: 23.175.24.62
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: Au1rxx-005-vless-2149395285
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  server: 23.175.24.78
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: Au1rxx-006-vless-2149466474
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  server: 23.175.24.78
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: Au1rxx-007-vless-2149395281
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  server: 116.206.93.33
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: Au1rxx-008-vless-2149442581
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  server: 163.128.99.186
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: Au1rxx-009-vless-2149465326
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-  server: 66.90.116.135
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: Au1rxx-010-vless-2149358498
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  server: 66.90.116.78
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-- name: Au1rxx-011-vless-2149358474
-  network: tcp
-  port: 2086
-  server: leviko-vn7994.shopingggg.ir
-  type: vless
-  udp: true
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 - cipher: aes-256-gcm
-  name: Au1rxx-012-shadowsocks-2149358460
+  name: Au1rxx-001-shadowsocks-2149358502
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: leviko-sg9462.shopingggg.ir
+  server: leviko-sg9385.shopingggg.ir
   type: ss
   udp: true
-- name: Au1rxx-013-trojan-2149463363
+- cipher: chacha20-ietf-poly1305
+  name: Au1rxx-002-shadowsocks-2149358452
+  password: qItG8SueYQcP
+  port: 443
+  server: leviko-es0761.shopingggg.ir
+  type: ss
+  udp: true
+- name: Au1rxx-003-trojan-2152772654
   password: UX82473651
   port: 443
-  server: 185.14.47.138
+  server: logical-kodiak.otter826.click
   skip-cert-verify: true
-  sni: peaceful-lamprey.otter826.click
+  sni: logical-kodiak.otter826.click
   type: trojan
   udp: true
-- name: Au1rxx-014-trojan-2150855425
+- name: Au1rxx-004-trojan-2152878351
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  skip-cert-verify: false
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
+- name: Au1rxx-005-trojan-2150855425
   password: UX82473651
   port: 443
   server: 45.135.228.80
@@ -895,44 +777,39 @@ proxies:
   sni: faithful-lemming.otter826.click
   type: trojan
   udp: true
-- name: Au1rxx-015-vless-2150513212
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  type: vless
+- name: Au1rxx-006-trojan-2155272478
+  password: UX82473651
+  port: 443
+  server: glad-mallard.otter826.click
+  skip-cert-verify: false
+  sni: ''
+  type: trojan
   udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+- name: Au1rxx-007-trojan-2152929222
+  password: UX82473651
+  port: 443
+  server: 87.121.33.206
+  skip-cert-verify: false
+  sni: inviting-serval.otter826.click
+  type: trojan
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: Au1rxx-016-vless-2149593283
+  name: Au1rxx-008-vless-2153452186
   network: tcp
   port: 443
   reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  server: 66.90.116.78
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+  server: 23.175.24.62
   servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: Au1rxx-018-vless-2149451207
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  server: 163.128.99.186
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: Au1rxx-019-vless-2150462614
+  name: Au1rxx-009-vless-2150462614
   network: tcp
   port: 443
   reality-opts:
@@ -944,9 +821,353 @@ proxies:
   type: vless
   udp: true
   uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: Au1rxx-011-vless-2150166777
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  server: 66.90.116.135
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: Au1rxx-012-vless-2149451207
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  server: 163.128.99.186
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+- name: Au1rxx-013-trojan-2152772646
+  password: UX82473651
+  port: 443
+  server: liked-doe.otter826.click
+  skip-cert-verify: true
+  sni: liked-doe.otter826.click
+  type: trojan
+  udp: true
+- name: Au1rxx-014-trojan-2155272486
+  password: UX82473651
+  port: 443
+  server: inviting-serval.otter826.click
+  skip-cert-verify: false
+  sni: ''
+  type: trojan
+  udp: true
+- name: Au1rxx-015-trojan-2152772656
+  password: UX82473651
+  port: 443
+  server: inviting-serval.otter826.click
+  skip-cert-verify: true
+  sni: inviting-serval.otter826.click
+  type: trojan
+  udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: Au1rxx-021-vless-2149356368
+  name: Au1rxx-016-vless-2149442594
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+  server: 23.175.24.62
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: Au1rxx-018-vless-2150056223
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  server: 66.90.116.135
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: Au1rxx-019-vless-2152798466
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  server: 163.128.99.186
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: Au1rxx-020-vless-2154901094
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc
+    short-id: 0123456789abcdef
+  server: 43.163.97.118
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e64815c8-fb92-47aa-874c-fe34fa750ae7
+- name: Au1rxx-022-vless-2150522614
+  network: tcp
+  port: 58
+  server: 129.146.138.113
+  type: vless
+  udp: true
+  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: Au1rxx-023-vless-2149358498
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  server: 66.90.116.78
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: Au1rxx-024-vless-2150223031
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
+    short-id: c5265be9bcd5c30c
+  server: 186.244.245.117
+  servername: gateway.icloud.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
+- client-fingerprint: firefox
+  name: Au1rxx-025-vless-2150223043
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw
+    short-id: 85338d3f6157600a
+  server: us02.dedione.mirrorspeed.com
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a0cbcae7-53b0-5972-a140-c896694207c2
+- alterId: 0
+  cipher: auto
+  name: Au1rxx-026-vmess-2150871484
+  network: tcp
+  port: 18000
+  server: 84.17.41.2
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: Au1rxx-027-trojan-2149748081
+  password: UX82473651
+  port: 443
+  server: 185.14.47.138
+  skip-cert-verify: false
+  sni: peaceful-lamprey.otter826.click
+  type: trojan
+  udp: true
+- name: Au1rxx-028-trojan-2152878350
+  password: UX82473651
+  port: 443
+  server: glad-mallard.otter826.click
+  skip-cert-verify: false
+  sni: glad-mallard.otter826.click
+  type: trojan
+  udp: true
+- name: Au1rxx-029-trojan-2152929224
+  password: UX82473651
+  port: 443
+  server: 87.121.33.34
+  skip-cert-verify: false
+  sni: liked-doe.otter826.click
+  type: trojan
+  udp: true
+- name: Au1rxx-030-trojan-2152772652
+  password: UX82473651
+  port: 443
+  server: glad-mallard.otter826.click
+  skip-cert-verify: true
+  sni: glad-mallard.otter826.click
+  type: trojan
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: Au1rxx-031-vless-2155851385
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: EBUEGanSWZvGrqoeqOaX4M-2K1mf-UU6iPizhSfYnBc
+    short-id: 518e5beb
+  server: vl.026.node-for-bigairport.com
+  servername: ap-northeast-1.console.aws.amazon.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+- client-fingerprint: random
+  name: Au1rxx-033-vless-2150726172
+  network: tcp
+  port: 13779
+  reality-opts:
+    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
+    short-id: af1bdd293097b664
+  server: 202.144.192.76
+  servername: tesla.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: Au1rxx-034-vless-2150323701
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+  server: 66.90.116.135
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: Au1rxx-035-vless-2149712827
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  server: 163.128.99.186
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+- alterId: 0
+  cipher: auto
+  name: Au1rxx-036-vmess-2153450738
+  network: tcp
+  port: 1270
+  server: 162.251.62.42
+  servername: 162.251.62.42
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: Au1rxx-037-hysteria2-2154233216
+  password: FuxeHy2_2026Pass
+  port: 443
+  server: oracle.fuxe-source.top
+  skip-cert-verify: false
+  sni: oracle.fuxe-source.top
+  type: hysteria2
+- name: Au1rxx-038-hysteria2-2149753977
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  port: 8443
+  server: 47.89.232.46
+  skip-cert-verify: true
+  sni: 47.89.232.46%252cus
+  type: hysteria2
+- name: Au1rxx-039-trojan-2155404670
+  password: UX82473651
+  port: 443
+  server: 94.177.131.173
+  skip-cert-verify: true
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
+- name: Au1rxx-040-trojan-2152878344
+  password: UX82473651
+  port: 443
+  server: inviting-serval.otter826.click
+  skip-cert-verify: false
+  sni: inviting-serval.otter826.click
+  type: trojan
+  udp: true
+- name: Au1rxx-041-trojan-2152929221
+  password: UX82473651
+  port: 443
+  server: 87.121.33.113
+  skip-cert-verify: false
+  sni: glad-mallard.otter826.click
+  type: trojan
+  udp: true
+- name: Au1rxx-042-trojan-2152930221
+  password: UX82473651
+  port: 443
+  server: 94.177.131.173
+  skip-cert-verify: false
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: Au1rxx-043-vless-2155851387
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg
+    short-id: 7a633511
+  server: vl.027.node-for-bigairport.com
+  servername: ap-northeast-2.console.aws.amazon.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+- name: Au1rxx-045-vless-2154895438
+  network: ws
+  port: 443
+  server: 45.135.235.255
+  servername: worker3.mepepek404.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9ce74bb-c0da-4865-80d3-32fedb7e2829
+- name: Au1rxx-046-vless-2155457302
+  network: tcp
+  port: 443
+  server: 91.199.84.134
+  servername: ekb.eg
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: Au1rxx-047-vless-2149356368
   network: raw
   port: 443
   reality-opts:
@@ -958,127 +1179,23 @@ proxies:
   type: vless
   udp: true
   uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-- cipher: aes-256-gcm
-  name: Au1rxx-022-shadowsocks-2149358502
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-sg9385.shopingggg.ir
-  type: ss
-  udp: true
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: Au1rxx-024-vless-2150323701
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-  server: 66.90.116.135
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: Au1rxx-025-vless-2150462634
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  server: 163.128.99.186
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: Au1rxx-026-vless-2149592588
+  name: Au1rxx-048-vless-2153980037
   network: tcp
-  port: 443
+  port: 52014
   reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  server: 163.128.99.186
-  servername: www.apple.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 149.40.57.135
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: Au1rxx-029-vless-2150139855
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
-    short-id: 48a23b8e56c6a285
-  server: 203.227.191.97
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
-- alterId: 0
-  cipher: auto
-  name: Au1rxx-030-vmess-2149595569
-  network: tcp
-  port: 18000
-  server: leviko-us1465.shopingggg.ir
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- name: Au1rxx-031-hysteria2-2152761534
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525a8%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525b3
-  type: hysteria2
-- name: Au1rxx-032-trojan-2152772654
-  password: UX82473651
-  port: 443
-  server: logical-kodiak.otter826.click
-  skip-cert-verify: true
-  sni: logical-kodiak.otter826.click
-  type: trojan
-  udp: true
-- name: Au1rxx-034-vless-2151128965
-  network: ws
-  port: 443
-  server: 104.16.79.73
-  servername: jkafhkak.jy.edus.lovie.me
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92bc3b48-60a2-4a2a-8146-9fc471cfe1f5
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: Au1rxx-035-vless-2150166777
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-  server: 66.90.116.135
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-- name: Au1rxx-036-vless-2150513205
-  network: ws
-  port: 8080
-  server: 104.18.37.228
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: Au1rxx-037-vless-2150431055
+  name: Au1rxx-049-vless-2150431055
   network: tcp
   port: 443
   reality-opts:
@@ -1090,109 +1207,162 @@ proxies:
   type: vless
   udp: true
   uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-- client-fingerprint: chrome
-  name: Au1rxx-038-vless-2150323702
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw
-    short-id: 85338d3f6157600a
-  server: 142.111.17.243
-  servername: www.microsoft.com
+- name: Au1rxx-050-vless-2153651708
+  network: grpc
+  port: 20115
+  server: 82.26.79.192
+  servername: multilocation.voskvpn.ru
+  skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: a0cbcae7-53b0-5972-a140-c896694207c2
-- name: Au1rxx-039-hysteria2-2152788660
-  password: Qgzr9bt3Mk1I7JBPePZa1Q==
-  port: 16888
-  server: 8.209.253.145
+  uuid: 92af69e0-1739-4149-a175-727276186064
+- client-fingerprint: chrome
+  name: Au1rxx-051-vless-2154593398
+  network: grpc
+  port: 33812
+  reality-opts:
+    public-key: rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c
+    short-id: 6fb688b3edeccf54
+  server: 103.112.70.144
+  servername: fr.jetstoreapp.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+- name: Au1rxx-052-hysteria2-2157327418
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
   skip-cert-verify: true
-  sni: 8.209.253.145
+  sni: 152.70.237.123%2ckr
   type: hysteria2
-- cipher: chacha20-ietf-poly1305
-  name: Au1rxx-040-shadowsocks-2149358482
-  password: ySGkGhr2sKHV
+- name: Au1rxx-053-hysteria2-2155586845
+  password: 559d806f-8143-441f-b785-ae61898ce88b
   port: 443
-  server: leviko-fr4843.shopingggg.ir
+  server: 45.130.254.89
+  skip-cert-verify: true
+  sni: nl-112-p9dt.new-wave-split.site
+  type: hysteria2
+- name: Au1rxx-054-hysteria2-2157511691
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 47.129.229.166
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+- cipher: 2022-blake3-chacha20-poly1305
+  name: Au1rxx-055-shadowsocks-2157496598
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.237.126.35
   type: ss
   udp: true
-- name: Au1rxx-041-trojan-2152878351
+- name: Au1rxx-057-trojan-2155585579
   password: UX82473651
   port: 443
-  server: logical-kodiak.otter826.click
-  skip-cert-verify: false
-  sni: logical-kodiak.otter826.click
-  type: trojan
-  udp: true
-- name: Au1rxx-042-trojan-2152930221
-  password: UX82473651
-  port: 443
-  server: 94.177.131.173
-  skip-cert-verify: false
-  sni: logical-kodiak.otter826.click
-  type: trojan
-  udp: true
-- name: Au1rxx-043-trojan-2150856150
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  port: 27100
-  server: f01.fzvip1.com
+  server: 87.121.33.206
   skip-cert-verify: true
-  sni: www.biliimg.com
+  sni: inviting-serval.otter826.click
   type: trojan
   udp: true
-- name: Au1rxx-044-trojan-2149748081
-  password: UX82473651
-  port: 443
-  server: 185.14.47.138
-  skip-cert-verify: false
-  sni: peaceful-lamprey.otter826.click
-  type: trojan
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: Au1rxx-046-vless-2150485907
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
-    short-id: c5265be9bcd5c30c
-  server: clash.zehh.de5.net
-  servername: gateway.icloud.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
 - client-fingerprint: chrome
-  name: Au1rxx-047-vless-2151316934
-  network: tcp
-  port: 27393
-  reality-opts:
-    public-key: QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w
-    short-id: a827c5c49e9bcf48
-  server: 199.195.254.136
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a3d18bab-1760-4002-8d81-41cb3b9fa77a
-- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: Au1rxx-048-vless-2150168711
+  name: Au1rxx-058-vless-2157445204
   network: tcp
   port: 443
   reality-opts:
-    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-    short-id: a3a578ab
-  server: 185.95.231.156
-  servername: www.apple.com
+    public-key: EBUEGanSWZvGrqoeqOaX4M-2K1mf-UU6iPizhSfYnBc
+    short-id: 518e5beb
+  server: vl.026.node-for-bigairport.com
+  servername: ap-northeast-1.console.aws.amazon.com
   tls: true
   type: vless
   udp: true
-  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: Au1rxx-059-vless-2155869745
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: rAxzB1FhfxBO9ijh5FLVmo21nVVrkGxnH9ZUaORZgQA
+    short-id: e34bd35bf4
+  server: vl.004.node-for-bigairport.com
+  servername: ap-east-1.console.aws.amazon.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: Au1rxx-060-vless-2157511686
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: VL5j9kQhFLzOJPGFe-E9Oa7ltcsv5ist9T5b8S4ePxQ
+    short-id: 1d9611f4d99ed34f
+  server: vl.001.node-for-bigairport.com
+  servername: ap-northeast-1.console.aws.amazon.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: Au1rxx-061-vless-2155851388
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -mfTYsZrNua6VlZPaMEV71rejbPyQ_7OmUqfF2pZWmw
+    short-id: d0de44
+  server: vl.005.node-for-bigairport.com
+  servername: us-west-2.console.aws.amazon.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+- name: Au1rxx-062-vless-2152876295
+  network: ws
+  port: 443
+  server: 104.16.79.73
+  servername: jkafhkak.jy.edus.lovie.me
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92bc3b48-60a2-4a2a-8146-9fc471cfe1f5
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: Au1rxx-063-vless-2156236093
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  server: 45.128.131.5
+  servername: api.ashfieldatlas.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: ed2fd84c-2f90-4375-96ef-90b2d07e80ae
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: Au1rxx-064-vless-2156234571
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  server: 45.128.131.5
+  servername: api.ashfieldatlas.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: ed2fd84c-2f90-4375-96ef-90b2d07e80ae
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: Au1rxx-049-vless-2149712821
+  name: Au1rxx-065-vless-2149712821
   network: tcp
   port: 443
   reality-opts:
@@ -1206,729 +1376,508 @@ proxies:
   uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: Au1rxx-050-vless-2149358472
+  name: Au1rxx-066-vless-2151136934
   network: tcp
-  port: 443
+  port: 28190
   reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: leviko-us9606.shopingggg.ir
-  servername: yahoo.com
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+    short-id: ''
+  server: 159.89.87.21
+  servername: aws.amazon.com
   tls: true
   type: vless
   udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- name: Au1rxx-051-hysteria2-2076600409
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-- name: Au1rxx-052-hysteria2-1853341683
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria2
-- name: Au1rxx-053-hysteria2-1828371224
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3
-  type: hysteria2
-- name: Au1rxx-054-hysteria2-1923902591
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2ôøωôøωôøωôøω
-  type: hysteria2
-- name: Au1rxx-055-hysteria2-1882963126
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2ð¨ð³
-  type: hysteria2
-- name: Au1rxx-056-hysteria2-1832765391
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: https://t.me/clashv8
-  type: hysteria2
-- name: Au1rxx-057-hysteria2-2074642000
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3
-  type: hysteria2
-- cipher: aes-128-gcm
-  name: Au1rxx-058-shadowsocks-2152511838
-  password: 3f857999-dd70-4629-8dcd-34a56258f643
-  port: 23451
-  server: zf-bgp.tunnel.dlidli.de
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: Au1rxx-059-shadowsocks-1959021485
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 137.184.89.151
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: Au1rxx-060-shadowsocks-1959070401
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.107.57
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: Au1rxx-061-shadowsocks-2049963432
-  password: itzvpn@321
-  port: 8388
-  server: 40.160.86.43
-  type: ss
-  udp: true
-- name: Au1rxx-062-trojan-2150856149
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  port: 27160
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: Au1rxx-063-vless-2076631912
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: Au1rxx-064-vless-2021093404
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: Au1rxx-065-vless-2046935360
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: chrome
-  name: Au1rxx-066-vless-2074696660
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  server: 46.250.250.149
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-- client-fingerprint: chrome
-  name: Au1rxx-067-vless-2041509429
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
 - type: vless
   name: free18-001-每天更新，请加电报群防止失联
-  server: 162.159.129.239
+  server: 150.241.87.52
   port: 443
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: senflarelink-node-71i.pages.dev
-  sni: senflarelink-node-71i.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- type: vless
-  name: free18-002-电报群：t.me/vvkj11
-  server: 185.193.29.123
-  port: 443
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  udp: true
-  tls: true
-  servername: notls.lukongtou.eu.org
-  sni: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: notls.lukongtou.eu.org
-- type: vless
-  name: free18-003-日期：12-12
-  server: 43.170.8.95
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- type: vless
-  name: free18-004-免费VPN：tt.vg/FJOE2Mm
-  server: 31.76.127.59
-  port: 443
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  udp: true
-  tls: true
-  servername: v9-eim.pages.dev
-  sni: v9-eim.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- type: vless
-  name: free18-005-🇭🇰_香港 (3)
-  server: 103.219.195.65
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- type: vless
-  name: free18-006-🇩🇴_多米尼加共和国
-  server: 181.36.229.212
-  port: 443
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  udp: true
-  tls: true
-  servername: 1.proxy2.us.ci.
-  sni: 1.proxy2.us.ci.
-  skip-cert-verify: false
-  alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: 1.proxy2.us.ci.
-- type: vless
-  name: free18-007-🇯🇵_日本
-  server: 13.196.179.169
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- type: vless
-  name: free18-008-🇮🇳_印度
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  udp: true
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  sni: xray-dmr3b3hy-calm-maple-7.cloady.io
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-- type: vless
-  name: free18-009-🇮🇳_印度 (2)
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  udp: true
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  sni: xray-dmr3b3hy-calm-maple-7.cloady.io
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-- type: vmess
-  name: free18-010-🇺🇸_美国 (7)
-  server: 204.12.225.226
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: avgobeat.org
-  sni: avgobeat.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- type: vless
-  name: free18-012-🇨🇭_瑞士
-  server: 194.147.173.117
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  udp: true
-  tls: true
-  servername: uk1.connectsuite.org
-  sni: uk1.connectsuite.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
-- type: vless
-  name: free18-013-🇮🇳_印度 (3)
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  udp: true
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  sni: xray-dmr3b3hy-calm-maple-7.cloady.io
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- type: vless
-  name: free18-014-🇺🇦_乌克兰
-  server: 91.196.163.185
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  udp: true
-  tls: true
-  servername: uk1.connectsuite.org
-  sni: uk1.connectsuite.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
-- type: vless
-  name: free18-015-🇷🇺_俄罗斯 (18)
-  server: 46.243.232.222
-  port: 2053
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  udp: true
-  tls: true
-  servername: scarletlagoon.com
-  sni: scarletlagoon.com
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/v1/updates
-    headers:
-      Host: scarletlagoon.com
-- type: vless
-  name: free18-016-🇷🇺_俄罗斯 (19)
-  server: 185.86.147.158
-  port: 443
-  uuid: c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e
-  udp: true
-  tls: true
-  servername: portal.rerowros.ru
-  sni: portal.rerowros.ru
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /rgws?x=varris2
-    headers:
-      Host: portal.rerowros.ru
-- type: vless
-  name: free18-017-🇷🇺_俄罗斯 (23)
-  server: 46.243.234.230
-  port: 2053
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  tls: true
-  servername: burstwe.net
-  sni: burstwe.net
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /api/v2/events
-    headers:
-      Host: burstwe.net
-- type: vless
-  name: free18-018-🇷🇺_俄罗斯 (28)
-  server: 185.178.208.167
-  port: 443
-  uuid: c6d4391d-cd7c-44f8-9c11-8205c41d1b81
-  udp: true
-  tls: true
-  servername: vizoai.art
-  sni: vizoai.art
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/v2/transform
-    headers:
-      Host: vizoai.art
-- type: vless
-  name: free18-019-🇷🇺_俄罗斯 (30)
-  server: hub.victoriamet.net
-  port: 443
-  uuid: 8ace3c13-a135-4857-bf6a-433a41e8aa28
-  udp: true
-  tls: true
-  servername: hub.victoriamet.net
-  sni: hub.victoriamet.net
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/c37b17e00136d3316b8adfe838f130ac
-    headers:
-      Host: hub.victoriamet.net
-- type: vless
-  name: free18-020-🇷🇺_俄罗斯 (32)
-  server: 185.178.208.167
-  port: 443
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
-  udp: true
-  tls: true
-  servername: bioton-trade.ru
-  sni: bioton-trade.ru
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- type: vless
-  name: free18-021-🇷🇺_俄罗斯 (33)
-  server: 95.129.236.149
-  port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  udp: true
-  tls: true
-  servername: d.nehtar.ru
-  sni: d.nehtar.ru
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
-    headers:
-      Host: d.nehtar.ru
-- type: vless
-  name: free18-022-🇺🇸_美国 (16)
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  udp: true
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  sni: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- type: vless
-  name: free18-023-🇺🇸_美国 (17)
-  server: scoremaple.ratethatrestaurant.org
-  port: 443
-  uuid: bb58b86a-3769-40a8-a478-56692ec808d8
-  udp: true
-  tls: true
-  servername: scoremaple.ratethatrestaurant.org
-  sni: scoremaple.ratethatrestaurant.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: scoremaple.ratethatrestaurant.org
-- type: vless
-  name: free18-024-🇦🇲_亚美尼亚
-  server: 88.218.92.157
-  port: 8443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: v2n4.11676767.xyz
-  sni: v2n4.11676767.xyz
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v2n4.11676767.xyz
-- type: vless
-  name: free18-025-🇺🇸_美国 (18)
-  server: connectdecoder.cleanfoodshop.org
-  port: 443
-  uuid: cc85cff4-8a13-49d6-b504-062876aba01f
-  udp: true
-  tls: true
-  servername: connectdecoder.cleanfoodshop.org
-  sni: connectdecoder.cleanfoodshop.org
-  skip-cert-verify: false
-  alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: connectdecoder.cleanfoodshop.org
-- type: vless
-  name: free18-026-🇺🇸_美国 (21)
-  server: socketrole.cleanfoodshop.org
-  port: 443
-  uuid: cc85cff4-8a13-49d6-b504-062876aba01f
-  udp: true
-  tls: true
-  servername: socketrole.cleanfoodshop.org
-  sni: socketrole.cleanfoodshop.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: socketrole.cleanfoodshop.org
-- type: trojan
-  name: free18-027-🇺🇸_美国 (24)
-  server: nltrj2.cryposikel.ru
-  port: 443
-  password: AQnjHrSSU8Lrc1pXsydoVRKAo-fp_04j
-  udp: true
-  tls: true
-  servername: nltrj2.cryposikel.ru
-  sni: nltrj2.cryposikel.ru
+  servername: pl.galacticworld.online
+  sni: pl.galacticworld.online
   skip-cert-verify: false
   client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /trojan
-    headers:
-      Host: nltrj2.cryposikel.ru
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
 - type: vless
-  name: free18-028-🇸🇪_瑞典 (5)
-  server: priceedge.cleanfoodshop.org
-  port: 443
-  uuid: bb58b86a-3769-40a8-a478-56692ec808d8
+  name: free18-002-电报群：t.me/vvkj11
+  server: 185.228.74.217
+  port: 9096
+  uuid: 604d61ee-b3a2-4f87-ac55-92d088e1b33e
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: priceedge.cleanfoodshop.org
-  sni: priceedge.cleanfoodshop.org
+  servername: www.starterapp.ru
+  sni: www.starterapp.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA
+    short-id: e535a583
+- type: vless
+  name: free18-003-日期：12-13
+  server: 13.141.51.162
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  sni: 55661dt.nl9.hopnode.icu
   skip-cert-verify: false
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: priceedge.cleanfoodshop.org
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
 - type: vless
-  name: free18-029-🇷🇺_俄罗斯 (78)
-  server: sienna.merlano.monster
+  name: free18-004-免费VPN：tt.vg/FJOE2Mm
+  server: 6d0d3ct.se5.h1clayd.shop
   port: 443
-  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   udp: true
   tls: true
-  servername: sienna.merlano.monster
-  sni: sienna.merlano.monster
+  servername: 6d0d3ct.se5.h1clayd.shop
+  sni: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- type: vless
+  name: free18-005-塞舌尔
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- type: vless
+  name: free18-006-塞舌尔 (2)
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- type: vless
+  name: free18-007-日本
+  server: 116.206.93.33
+  port: 443
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+- type: vless
+  name: free18-008-韩国
+  server: 43.155.208.90
+  port: 443
+  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: w.fugui.us
+  sni: w.fugui.us
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
+    short-id: 9cab9354c40d5f68
+- type: vless
+  name: free18-009-荷兰 (3)
+  server: c3c488t.de27.hopnode.icu
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: c3c488t.de27.hopnode.icu
+  sni: c3c488t.de27.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+- type: trojan
+  name: free18-010-美国 (86)
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- type: vless
+  name: free18-011-荷兰 (5)
+  server: 8cc3e3t.us12.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 8cc3e3t.us12.safetunn.shop
+  sni: 8cc3e3t.us12.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+- type: vless
+  name: free18-012-塞舌尔 (3)
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  sni: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- type: vless
+  name: free18-013-塞舌尔 (4)
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  sni: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- type: vless
+  name: free18-014-塞舌尔 (5)
+  server: 196.196.148.234
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 8cc3e3t.us12.safetunn.shop
+  sni: 8cc3e3t.us12.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+- type: vless
+  name: free18-015-俄罗斯 (3)
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  sni: bdc5a0t.lt4.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- type: vless
+  name: free18-016-俄罗斯 (4)
+  server: 45.92.143.22
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: 95e489t.pl17.hopnode.icu
+  sni: 95e489t.pl17.hopnode.icu
+  skip-cert-verify: false
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+- type: vless
+  name: free18-017-塞舌尔 (7)
+  server: 196.242.10.27
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  udp: true
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  sni: 8d3887t.nl25.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+- type: vless
+  name: free18-018-俄罗斯 (6)
+  server: 45.92.143.22
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: 95e489t.pl17.hopnode.icu
+  sni: 95e489t.pl17.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+- type: vless
+  name: free18-020-俄罗斯 (8)
+  server: 80.66.79.158
+  port: 443
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  udp: true
+  tls: true
+  servername: 90ac46t.msk1.safetunn.shop
+  sni: 90ac46t.msk1.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+- type: vless
+  name: free18-021-俄罗斯 (10)
+  server: 45.92.143.22
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: 95e489t.pl17.hopnode.icu
+  sni: 95e489t.pl17.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+- type: vless
+  name: free18-023-俄罗斯 (12)
+  server: cdn-usa.peregrine-sub.net
+  port: 25323
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cdn-usa.peregrine-sub.net
+  sni: cdn-usa.peregrine-sub.net
+  skip-cert-verify: false
+  client-fingerprint: edge
+  reality-opts:
+    public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
+    short-id: 9b4f3c3936a17085
+- type: vless
+  name: free18-024-俄罗斯 (13)
+  server: 85.192.30.179
+  port: 8443
+  uuid: 1f93b2d4-f75b-411a-9142-137601d600f0
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg
+    short-id: abcd
+- type: vless
+  name: free18-025-俄罗斯 (14)
+  server: 136.234.36.210
+  port: 443
+  uuid: 81d0613c-8ffe-4771-bc1a-0a04224e8fc0
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: perdelka.belka.tv
+  sni: perdelka.belka.tv
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+- type: vless
+  name: free18-026-俄罗斯 (15)
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  sni: bdc5a0t.lt4.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- type: vless
+  name: free18-027-德国 (3)
+  server: 35752dr.es1.hopnode.icu
+  port: 25330
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 35752dr.es1.hopnode.icu
+  sni: 35752dr.es1.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+- type: vless
+  name: free18-028-俄罗斯 (16)
+  server: 136.234.36.210
+  port: 443
+  uuid: 81d0613c-8ffe-4771-bc1a-0a04224e8fc0
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: perdelka.belka.tv
+  sni: perdelka.belka.tv
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+- type: vless
+  name: free18-029-荷兰 (6)
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: api-v2.adhara.gripe
+  sni: api-v2.adhara.gripe
   skip-cert-verify: false
   alpn:
-  - http/1.1
+  - h2
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de4/stream
-    headers:
-      Host: sienna.merlano.monster
 - type: vless
-  name: free18-030-🇩🇪_德国 (21)
-  server: latticegraph.stratos-fn.com
+  name: free18-030-荷兰 (7)
+  server: 88.210.12.89
   port: 443
-  uuid: a5158582-5a0a-4a42-abca-723b0e76f9a2
+  uuid: cfc856cf-f830-4f58-889c-11a7af76784e
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: latticegraph.stratos-fn.com
-  sni: latticegraph.stratos-fn.com
+  servername: n4k8s2u3p7.kaspers.icu
+  sni: n4k8s2u3p7.kaspers.icu
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: latticegraph.stratos-fn.com
+  reality-opts:
+    public-key: cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc
+    short-id: 2e7feb84
 - type: vless
-  name: free18-031-🇺🇸_美国 (30)
-  server: de132.tcpnet.fun
-  port: 443
-  uuid: a8f26491-1297-40b8-bbec-8d2213fca049
+  name: free18-031-荷兰 (8)
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: de132.tcpnet.fun
-  sni: de132.tcpnet.fun
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /shop/checkout/merge
-    headers:
-      Host: de132.tcpnet.fun
-- type: vless
-  name: free18-032-🇺🇸_美国 (31)
-  server: activebridge.cleanfoodshop.org
-  port: 443
-  uuid: c8f1c8c4-7b93-46c6-b44a-443fede9dab7
-  udp: true
-  tls: true
-  servername: activebridge.cleanfoodshop.org
-  sni: activebridge.cleanfoodshop.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: activebridge.cleanfoodshop.org
-- type: vless
-  name: free18-033-🇺🇸_美国 (33)
-  server: 172.66.3.197
-  port: 2087
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  udp: true
-  tls: true
-  servername: io2.nnnr.me
-  sni: io2.nnnr.me
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /content/wiki/img/proxyip=proxyip.sg.cmliussss.net
-    headers:
-      Host: io2.nnnr.me
-- type: vless
-  name: free18-034-🇷🇺_俄罗斯 (113)
-  server: spindle.filnex.baby
-  port: 443
-  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
-  udp: true
-  tls: true
-  servername: elderglade.elvano.website
-  sni: elderglade.elvano.website
+  servername: api-v2.adhara.gripe
+  sni: api-v2.adhara.gripe
   skip-cert-verify: false
   alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de5/stream
-    headers:
-      Host: elderglade.elvano.website
+  - h2
+  client-fingerprint: chrome
 - type: vless
-  name: free18-035-🇷🇺_俄罗斯 (115)
-  server: mintleaf.moltex.click
-  port: 443
-  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  name: free18-032-荷兰 (9)
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: mintleaf.moltex.click
-  sni: mintleaf.moltex.click
+  servername: api-v2.adhara.gripe
+  sni: api-v2.adhara.gripe
   skip-cert-verify: false
-  alpn:
-  - http/1.1
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de4/stream
-    headers:
-      Host: mintleaf.moltex.click
 - type: vless
-  name: free18-036-🇩🇪_德国
+  name: free18-033-荷兰 (10)
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: api-v2.adhara.gripe
+  sni: api-v2.adhara.gripe
+  skip-cert-verify: false
+- type: vless
+  name: free18-034-荷兰 (12)
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  sni: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- type: vless
+  name: free18-035-荷兰 (13)
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 76574ct.nl8.h1clayd.click
+  sni: 76574ct.nl8.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+- type: vless
+  name: free18-037-爱沙尼亚
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  sni: 6eceedt.tr2.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+- type: vless
+  name: free18-038-爱沙尼亚 (2)
+  server: 79.182.72.1
+  port: 443
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  udp: true
+  tls: true
+  servername: 4d4f0et.ee5.safetunn.shop
+  sni: 4d4f0et.ee5.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+- type: vless
+  name: free18-039-德国 (4)
   server: 130.78.23.12
   port: 443
   uuid: 2b884bbc-5674-4360-a782-62189b5ec314
@@ -1943,22 +1892,36 @@ proxies:
     public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
     short-id: f7d0420b8ab26060
 - type: vless
-  name: free18-037-🇧🇷_巴西
-  server: 179.253.160.59
-  port: 8443
-  uuid: eba1353a-e926-476d-b92b-5370f85467be
+  name: free18-040-德国 (7)
+  server: 35752dr.es1.hopnode.icu
+  port: 25330
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: nl12.zelviroi.org
-  sni: nl12.zelviroi.org
+  servername: 35752dr.es1.hopnode.icu
+  sni: 35752dr.es1.hopnode.icu
   skip-cert-verify: false
-  client-fingerprint: edge
   reality-opts:
-    public-key: awCMX-oqu_IX--GT6zFN730RlDibgKpd6pRFqkZ9SGI
-    short-id: bcc28fb511500088
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
 - type: vless
-  name: free18-038-🇸🇨_塞舌尔
+  name: free18-041-德国 (8)
+  server: 35752dr.es1.hopnode.icu
+  port: 25330
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 35752dr.es1.hopnode.icu
+  sni: 35752dr.es1.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+- type: vless
+  name: free18-044-塞舌尔 (10)
   server: 196.196.148.227
   port: 443
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
@@ -1967,54 +1930,24 @@ proxies:
   servername: 6d0d3ct.se5.h1clayd.shop
   sni: 6d0d3ct.se5.h1clayd.shop
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
 - type: vless
-  name: free18-039-🇩🇪_德国 (4)
-  server: 144.31.164.131
+  name: free18-045-美国 (91)
+  server: 150.241.87.52
   port: 443
-  uuid: 8cc52ca2-e621-4db2-b55e-25191e0b9814
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: ger.soulboy.ru
-  sni: ger.soulboy.ru
+  servername: pl.galacticworld.online
+  sni: pl.galacticworld.online
   skip-cert-verify: false
-  client-fingerprint: qq
+  client-fingerprint: chrome
   reality-opts:
-    public-key: UPvmStz6WaDabe4y2m6tSJqhLcpYGebrAvo7UWCvnTI
-    short-id: 6ba7b810
-- type: vless
-  name: free18-040-🇺🇸_美国 (3)
-  server: 191.44.19.47
-  port: 443
-  uuid: 9fcec32a-65db-45bb-a3bf-5ae3a0b5afff
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: lark-thicket.cdn.cachefleet.com
-  sni: lark-thicket.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: LcxpMyEhHOnoLDsGE8eY8ucHbZ2oByGihDGBnYpH_yo
-    short-id: 43e3261006bf44b2
-- type: vless
-  name: free18-041-🇫🇷_法国
-  server: 213.199.57.127
-  port: 2087
-  uuid: 0f82d566-1273-43c5-a73c-229997b3b4b0
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: blog.api.www.cloudflare.com
-  sni: blog.api.www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc
-    short-id: '42'
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
 - type: anytls
   name: Barabama-001-🇹🇼TW台湾丨yoyapai.com
   server: a54ge.df6h451rh.xin
@@ -2147,20 +2080,6 @@ proxies:
   sni: docs.microsoft.com
   skip-cert-verify: false
   client-fingerprint: chrome
-- type: vless
-  name: Barabama-070-🇪🇸ES西班牙丨yoyapai.com
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
 - type: vless
   name: Barabama-071-🇭🇺HU匈牙利丨yoyapai.com
   server: 45.198.87.173
@@ -2464,144 +2383,94 @@ proxies:
     path: /connect-v1
     host: frfx.pafaktalaei.ir
     mode: auto
-- name: ermaozi-015-@V2ray_Alpha🫑 5
-  obfs: salamander
-  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
+- type: vless
+  name: Barabama-091-❓未知丨yoyapai.com (34)
+  server: dey.lnmarketplace.net
+  port: 443
+  uuid: 3536e1fa-0850-44d1-b123-925ce12476cf
+  udp: true
+  tls: true
+  servername: dey.lnmarketplace.net
+  sni: dey.lnmarketplace.net
   skip-cert-verify: false
-  sni: portal-702s5.tokmods.top
-  tls: false
-  type: hysteria2
-- name: ermaozi-017-@OutlineReleasedKey
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: false
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: ermaozi-019-236
-  obfs: salamander
-  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
-  skip-cert-verify: false
-  sni: 'portal-702s5.tokmods.top#@ConfigV2RayNG | 🇺🇸 '
-  tls: false
-  type: hysteria2
-- name: ermaozi-021-🪔2@oneclickvpnkeys
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.53
-  sni: us.oneokser.com
-  tls: false
-  type: hysteria2
-- name: ermaozi-022-🪔3@oneclickvpnkeys
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.56
-  sni: edge1.oneokser.com
-  tls: false
-  type: hysteria2
-- name: ermaozi-023-🪔5@oneclickvpnkeys
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.59
-  sni: proxy.oneokser.com
-  tls: false
-  type: hysteria2
-- name: ermaozi-024-🪔7@oneclickvpnkeys
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.60
-  sni: cache.oneokser.com
-  tls: false
-  type: hysteria2
-- name: ermaozi-029-🇸🇬SG-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.179.83.132
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: ermaozi-030-🇰🇷KR-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.180.202.251
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: 'ermaozi-032-@OutlineReleasedKey #3'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: pl.alderfield.apruxdomain.xyz
-  sni: pl.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: 'ermaozi-033-@OutlineReleasedKey #4'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: se-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-  sni: se-reserv.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: ermaozi-035-📟100@oneclickvpnkeys
-  password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
-  port: 443
-  server: buch-3.turbo-tunnel.com
-  tls: false
-  type: hysteria2
-- name: ermaozi-041-Telegram@vpnjey
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: Telegram-vpnjey
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- alpn:
+  alpn:
   - h2
-  - http/1.1
-  - h3
-  name: ermaozi-051-@ICV2RAY
-  obfs: salamander
-  obfs-password: 3o2w8n0teyh0syjs
-  password: ai8f50xzr51p6qwn
-  port: 31229
-  server: itxa1poj.zibayeman.com
-  skip-cert-verify: false
-  sni: itxa1poj.zibayeman.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /kavir
+    host: dey.lnmarketplace.net
+    mode: stream-one
+- name: ermaozi-015-🇺🇸9@exclavevpn
+  password: 106a7dd1-8701-4016-82fb-eb75226390ff
+  port: 443
+  server: img.chesslore.wiki
   tls: false
   type: hysteria2
-- name: ermaozi-054-🪔12@oneclickvpnkeys
-  obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
-  password: capadm258b1ab7
+- client-fingerprint: chrome
+  name: ermaozi-022-@VPsave
+  password: 106a7dd1-8701-4016-82fb-eb75226390ff
   port: 443
-  server: 95.216.27.15
+  server: img.chesslore.wiki
+  sni: img.chesslore.wiki
+  tls: false
+  type: hysteria2
+- name: ermaozi-023-🧊1@oneclickvpnkrys
+  password: 121c1466-88d1-4747-8a3a-90cdfe6c9c01
+  port: 443
+  server: 150.241.107.130
+  sni: play2.garden-notes.casa
+  tls: false
+  type: hysteria2
+- name: ermaozi-028-💠95@oneclickvpnkeys
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  port: 14443
+  server: 5.175.236.198
+  sni: top8hs.online
+  tls: false
+  type: hysteria2
+- name: ermaozi-029-@canfingV2rayNG
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  port: 14443
+  server: nl.angelinavpn.com
+  sni: top8hs.online
+  tls: false
+  type: hysteria2
+- name: 'ermaozi-030-@OutlineReleasedKey #1'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.163
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: ermaozi-033-🇷🇺242326 | ⚡️Telegram = t.me/S...
+  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
+  port: 25443
+  server: hy2.u-xo.ru
+  sni: hy2.u-xo.ru
+  tls: false
+  type: hysteria2
+- name: ermaozi-034-💠44@oneclickvpnkeys
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+  password: HowdyHysteria2023w0W
+  port: 8443
+  server: hysteria.udpgw.com
   skip-cert-verify: true
-  sni: vpn.local
+  sni: sni-here.com
   tls: false
   type: hysteria2
-- name: 'ermaozi-055-@OutlineReleasedKey #7'
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: dc1.evilnet.lat
-  sni: dc1.evilnet.lat
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 'ermaozi-047-@canfingV2rayNG #1'
+  password: a8dffcbf-d83e-4711-8694-3a865c39704f
+  port: 444
+  server: ru-mow-01.theunknows.com
+  sni: ru-mow-01.theunknows.com
   tls: false
   type: hysteria2
-- name: ermaozi-056-@vpnbaz
+- name: 'ermaozi-053-@OutlineReleasedKey #7'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: 50.7.38.243
@@ -2609,40 +2478,24 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: ermaozi-057-📟45@oneclickvpnkeys
-  password: dongtaiwang.com
-  port: 22000
-  server: 62.210.124.146
+- name: ermaozi-054-🧊94@oneclickvpnkrys
+  password: f25f19f29ce3fb53a35bf1b35b452a43
+  port: 50160
+  server: 129.159.156.109
   skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
-- name: ermaozi-058-🪔62@oneclickvpnkeys
-  password: dongtaiwang.com
-  port: 443
-  server: 2001:bc8:32d7:17b::11
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
-- name: ermaozi-059-🪔61@oneclickvpnkeys
-  password: dongtaiwang.com
-  port: 443
-  server: 2001:bc8:32d7:17b::13
-  skip-cert-verify: true
-  sni: www.microsoft.com
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - alpn:
   - h3
-  name: 'ermaozi-060-@OutlineReleasedKey #9'
+  name: 'ermaozi-055-@OutlineReleasedKey #8'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: 'ermaozi-061-@confiig_hub #1'
+- name: 'ermaozi-056-@confiig_hub #1'
   obfs: salamander
   obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
   password: p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR
@@ -2652,17 +2505,7 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- name: ermaozi-062-برای اتصال دائمی جوین شو🫟 Tele...
-  obfs: salamander
-  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
-  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
-  port: 8443
-  server: 49.12.106.247
-  skip-cert-verify: false
-  sni: 49.12.106.247
-  tls: false
-  type: hysteria2
-- name: 'ermaozi-063-Telegram@vpnjey #8'
+- name: 'ermaozi-057-Telegram@vpnjey #7'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJEy
@@ -2672,7 +2515,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'ermaozi-064-Telegram@vpnjey #9'
+- name: 'ermaozi-058-Telegram@vpnjey #8'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJEy
@@ -2682,7 +2525,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'ermaozi-065-Telegram@vpnjey #10'
+- name: 'ermaozi-059-Telegram@vpnjey #9'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJey
@@ -2692,7 +2535,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'ermaozi-066-Telegram@vpnjey #11'
+- name: 'ermaozi-060-Telegram@vpnjey #10'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vPNJey
@@ -2702,7 +2545,27 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'ermaozi-067-Telegram@vpnjey #12'
+- name: 'ermaozi-061-Telegram@vpnjey #11'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNjEy
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'ermaozi-062-Telegram@vpnjey #12'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNjEy
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'ermaozi-063-Telegram@vpnjey #13'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJEy
@@ -2712,7 +2575,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'ermaozi-068-Telegram@vpnjey #13'
+- name: 'ermaozi-064-Telegram@vpnjey #14'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJEy
@@ -2722,7 +2585,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'ermaozi-069-Telegram@vpnjey #14'
+- name: 'ermaozi-065-Telegram@vpnjey #15'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJey
@@ -2732,7 +2595,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'ermaozi-070-Telegram@vpnjey #15'
+- name: 'ermaozi-066-Telegram@vpnjey #16'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJey
@@ -2742,7 +2605,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'ermaozi-071-Telegram@vpnjey #16'
+- name: 'ermaozi-067-Telegram@vpnjey #17'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpnJey
@@ -2752,7 +2615,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'ermaozi-072-Telegram@vpnjey #17'
+- name: 'ermaozi-068-Telegram@vpnjey #18'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpnjey
@@ -2762,7 +2625,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: ermaozi-073-🏳[www.v2nodes.com] vless-
+- name: ermaozi-069-🇦🇪[www.v2nodes.com] vless-AE-1...
   network: ws
   port: 14430
   server: 95.174.68.188
@@ -2774,7 +2637,7 @@ proxies:
     headers:
       Host: 95.174.68.188
     path: /vless
-- name: ermaozi-074-🇦🇪[www.v2nodes.com] vless-AE-1...
+- name: 'ermaozi-070-🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   network: ws
   port: 22573
   server: 84.235.244.108
@@ -2786,806 +2649,905 @@ proxies:
     headers:
       Host: uae.unixzone.us
     path: /
-- name: Anaer-001-美国 001
-  type: vmess
+- name: ermaozi-071-🇸🇬[www.v2nodes.com] vless-SG
   network: ws
-  server: 162.159.1.33
   port: 8080
-  uuid: d9c5ec6a-a8d8-4732-8447-56fbd2f93e96
+  server: www.gov.se
+  servername: www.gov.se
   tls: false
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
   ws-opts:
     headers:
-      Host: pcs-referenced-camera-concerns.trycloudflare.com
-    path: d9c5ec6a-a8d8-4732-8447-56fbd2f93e96-vm
-- name: Anaer-002-土耳其 001
-  type: vmess
-  network: http
-  server: 78.111.102.232
-  port: 3389
-  uuid: 9c050a86-d612-48f1-ec32-e573df08a1b7
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+    path: /
+- name: 'ermaozi-072-🇸🇬[www.v2nodes.com] vless-SG #1'
+  network: ws
+  port: 2052
+  server: 104.18.109.147
   tls: false
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
+- client-fingerprint: chrome
+  name: ermaozi-073-🇭🇰[www.v2nodes.com] vless-HK
+  network: ws
+  port: 443
+  server: 185.155.235.58
+  servername: senflarelink-node-ze0qm5.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-ze0qm5.pages.dev
+    path: /
+- name: ermaozi-074-🇸🇬[www.v2nodes.com] vless-SG-2...
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
+  type: vless
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
+- name: 'ermaozi-075-🇸🇬[www.v2nodes.com] vless-SG #3'
+  network: ws
+  port: 2053
+  server: 162.159.236.234
+  servername: jghj-4yv.pages.dev
+  tls: true
+  type: vless
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: jghj-4yv.pages.dev
+    path: /favs/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
+- alpn:
+  - http/1.1
+  name: 'ermaozi-076-🇸🇬[www.v2nodes.com] vless-SG #4'
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  tls: true
+  type: vless
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  ws-opts:
+    headers:
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+    path: /9BozNyvQ8VdRvsYX?ed=2560fp=unsafe
+- name: ermaozi-077-🇨🇾[www.v2nodes.com] vless-CY-1...
+  network: ws
+  port: 443
+  server: 213.111.177.107
+  servername: vlso5.1d.mom
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  ws-opts:
+    headers:
+      Host: vlso5.1d.mom
+    path: /fp=chrome
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: ermaozi-078-🇩🇪[www.v2nodes.com] vless-DE-1...
+  network: grpc
+  port: 443
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+- name: Anaer-020-巴西 002
+  type: vless
+  network: grpc
+  server: 179.254.166.7
+  port: 443
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+  servername: slotsecondary.cleanfoodshop.org
+  tls: true
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+- name: Anaer-021-巴西 003
+  type: vless
+  network: grpc
+  server: 179.254.166.6
+  port: 443
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  servername: voucherportal.cleanfoodshop.org
+  tls: true
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+- name: Anaer-022-巴西 004
+  type: vless
+  network: grpc
+  server: 179.254.166.8
+  port: 443
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+  servername: rankbackoff.cleanfoodshop.org
+  tls: true
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+- name: Anaer-023-美国 005
+  type: vless
+  network: ws
+  server: 104.18.40.114
+  port: 2096
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  servername: iok990.pages.dev
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: iok990.pages.dev
+    path: /
+- name: Anaer-024-巴西 005
+  type: vless
+  network: grpc
+  server: 187.55.160.179
+  port: 443
+  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+  servername: alder-fen.cdn.cachefleet.com
+  tls: true
+  client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: lqf494l6wg00q71y
+- name: Anaer-025-美国 006
+  type: vless
+  network: ws
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  servername: ov-france1.09vpn.com
+  tls: false
+  ws-opts:
+    headers:
+      Host: ov-france1.09vpn.com
+    path: /vless/
+- name: Anaer-026-美国 007
+  type: vless
+  network: ws
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  tls: false
+  ws-opts:
+    headers:
+      Host: 13.140.56.100
+    path: /vless
+- name: Anaer-027-美国 008
+  type: vless
+  network: ws
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
+- name: Anaer-028-法国 001
+  type: vless
+  network: ws
+  server: 163.172.213.174
+  port: 80
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  tls: false
+  ws-opts:
+    headers:
+      Host: SC-TheNetherlands2.09vpn.com
+    path: /vless/
+- name: Anaer-029-瑞士 001
+  type: vless
+  network: grpc
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: Anaer-030-美国 009
+  type: vless
+  network: ws
+  server: 172.67.76.35
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  servername: jghj-4yv.pages.dev
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: jghj-4yv.pages.dev
+    path: /redirect.html/proxyip=ProxyIP.US.CMLiussss.net
+- name: Anaer-031-美国 010
+  type: vless
+  network: ws
+  server: 162.159.158.225
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  servername: jghj-4yv.pages.dev
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: jghj-4yv.pages.dev
+    path: /season/game/proxyip=ProxyIP.US.CMLiussss.net
+- name: Anaer-032-美国 011
+  type: vless
+  network: ws
+  server: 172.64.150.18
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  tls: true
+  ws-opts:
+    headers:
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+    path: /?edfp=chrome
+- name: Anaer-033-美国 012
+  type: vless
+  network: ws
+  server: 104.18.41.157
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  servername: jghj-4yv.pages.dev
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: jghj-4yv.pages.dev
+    path: /novels/stars/star/proxyip=ProxyIP.US.CMLiussss.net
+- name: Anaer-034-美国 013
+  type: vless
+  network: ws
+  server: 104.26.14.111
+  port: 2096
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  tls: true
+  ws-opts:
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    path: /novels/torrent/teacher/pasargadcofp=firefox
+- name: Anaer-035-美国 014
+  type: vless
+  network: tcp
+  server: 199.102.217.41
+  port: 443
+  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
+  servername: www.microsoft.com
+  tls: true
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+- name: Anaer-036-美国 015
+  type: vless
+  network: ws
+  server: uspanel.unixzone.us
+  port: 30016
+  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
+  servername: uspanel.unixzone.us
+  tls: false
+  ws-opts:
+    headers:
+      Host: uspanel.unixzone.us
+    path: /usserver
+- name: Anaer-037-美国 016
+  type: trojan
+  network: ws
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
+- name: Anaer-038-美国 017
+  type: trojan
+  network: ws
+  server: 104.18.35.86
+  port: 2096
+  password: '123456'
+  skip-cert-verify: true
+  sni: 321dfbc6.uir-9i6.pages.dev
+  ws-opts:
+    headers:
+      Host: 321dfbc6.uir-9i6.pages.dev
+    path: /
+- name: Anaer-039-中国 001
+  type: trojan
+  network: tcp
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  skip-cert-verify: true
+  udp: true
+  sni: zhilegelian444.bpca2026.top
+- name: Anaer-040-美国 018
+  type: vless
+  network: ws
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  tls: false
+  udp: true
+  ws-opts:
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+    path: /zaya
+- name: Anaer-041-澳大利亚 001
+  type: vless
+  network: ws
+  server: www.yearn.studio
+  port: 443
+  uuid: 54c268b2-10e4-4e5f-931d-71f3fae3ac26
+  servername: www.yearn.studio
+  tls: true
+  udp: true
+  client-fingerprint: firefox
+  encryption: mlkem768x25519plus.native.0rtt.i3nEdZDcjYKq3qFFKcdWpamvo17YRV_kqDodhC6j6lw
+  ws-opts:
+    headers:
+      Host: d3h.ircloud.space
+    path: /up
+- name: Anaer-042-美国 019
+  type: vless
+  network: ws
+  server: sienna.merlano.monster
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  servername: sienna.merlano.monster
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: sienna.merlano.monster
+    path: /api/de4/stream
+- name: Anaer-043-美国 020
+  type: vless
+  network: grpc
+  server: cobblestone.merlano.monster
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  servername: cobblestone.merlano.monster
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de5.v1
+- name: Anaer-044-美国 021
+  type: vless
+  network: ws
+  server: spindle.filnex.baby
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  servername: elderglade.elvano.website
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: elderglade.elvano.website
+    path: /api/de5/stream
+- name: Anaer-045-伊朗 001
+  type: vless
+  network: http
+  server: swe4.mlbaz.ir
+  port: 8880
+  uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
+  tls: false
+  udp: true
+  encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
   http-opts:
+    headers:
+      Host:
+      - ajax.googleapis.com
     method: GET
     path:
     - /
-- name: Anaer-003-美国 002
-  type: vmess
-  network: ws
-  server: 172.67.152.170
-  port: 2052
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: mahilu.site
-    path: /
-- name: Anaer-004-美国 003
-  type: vmess
-  network: ws
-  server: russia.com
-  port: 2095
-  uuid: 6658a3a6-225a-4d33-a5d2-82cfde565b4e
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ssrsub.v03.ssrsub.com
-    path: /api/v3/download.getFile
-- name: Anaer-005-美国 004
-  type: vmess
-  network: ws
-  server: cold-dawn-9246.fly.dev
+- name: Anaer-046-巴西 006
+  type: vless
+  network: xhttp
+  server: 201.34.142.108
   port: 443
-  uuid: ea4909ef-7ca6-4b46-bf2e-6c07896ef338
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  xhttp-opts:
+    mode: auto
+    path: /assets/nlrelay01/
+- name: Anaer-047-俄罗斯 001
+  type: vless
+  network: xhttp
+  server: ru-nltw1.wemakecode.ru
+  port: 443
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  servername: ru-nltw1.wemakecode.ru
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  xhttp-opts:
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+    path: /api/v2/nl-xhttp/
+- name: Anaer-048-美国 022
+  type: vless
+  network: ws
+  server: guessable-turnpikes.cdn-content.com
+  port: 443
+  uuid: fa2ced7f-ab56-4c6a-aa6c-d0a5aa1989f9
+  servername: guessable-turnpikes.cdn-content.com
+  tls: true
+  udp: true
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+    path: /ws
+- name: Anaer-049-美国 023
+  type: vless
+  network: http
+  server: hozix.ge.takrah.xyz
+  port: 22
+  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
+  tls: false
+  udp: true
+  encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
+  http-opts:
+    headers:
+      Host:
+      - hubspot.com
+    method: GET
+    path:
+    - /
+- name: Anaer-050-美国 024
+  type: vmess
+  network: ws
+  server: 154.9.249.77
+  port: 20244
+  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
+  skip-cert-verify: false
+  tls: false
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: 154.9.249.77
+    path: /
+- name: Anaer-051-美国 025
+  type: vmess
+  network: ws
+  server: uk01a.anyco.vip
+  port: 443
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+  skip-cert-verify: false
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: cold-dawn-9246.fly.dev
-    path: /ea4909ef-7ca6-4b46-bf2e-6c07896ef338-vm
-- name: Anaer-006-美国 005
-  type: vmess
-  network: ws
-  server: 162.159.137.249
-  port: 8080
-  uuid: 028c8131-9e3e-4836-94ac-ea7f24d4d05a
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: nest-emily-healing-h.trycloudflare.com
-    path: 028c8131-9e3e-4836-94ac-ea7f24d4d05a-vm
-- name: Anaer-007-美国 006
-  type: vmess
-  network: ws
-  server: 104.21.82.39
-  port: 2052
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: mahilu.site
+      Host: www.bing.com
     path: /
-- name: Anaer-008-其他 001
+- name: Anaer-052-美国 026
   type: vmess
   network: ws
-  server: mahilu.site
-  port: 2052
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: mahilu.site
-    path: /
-- name: Anaer-009-美国 007
-  type: vmess
-  network: ws
-  server: 23.227.39.24
-  port: 8080
-  uuid: 9258153a-dc97-4e39-9037-009abfc4fed0
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: per-essex-patterns-bowling.trycloudflare.com
-    path: 9258153a-dc97-4e39-9037-009abfc4fed0-vm
-- name: Anaer-010-法国 001
-  type: vmess
-  network: ws
-  server: 94.140.0.110
-  port: 8880
-  uuid: 0d1bf26a-ce97-4707-a270-7f4d2ae37334
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: food.zhaal.ir
-    path: /
-- name: Anaer-011-美国 008
-  type: vmess
-  network: ws
-  server: 23.227.38.22
-  port: 8080
-  uuid: 9258153a-dc97-4e39-9037-009abfc4fed0
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: per-essex-patterns-bowling.trycloudflare.com
-    path: 9258153a-dc97-4e39-9037-009abfc4fed0-vm
-- name: Anaer-012-美国 009
-  type: trojan
-  network: ws
-  server: 23.227.38.11
-  port: 443
-  password: b17fa17d-13a0-4e8a-a398-8e549ea8b208
-  skip-cert-verify: true
-  sni: syndication-statutes-wanted-logo.trycloudflare.com
-  ws-opts:
-    headers:
-      Host: syndication-statutes-wanted-logo.trycloudflare.com
-    path: /argox-tr
-- name: Anaer-013-美国 010
-  type: vmess
-  network: ws
-  server: fbi.gov
-  port: 8080
-  uuid: ef8c954e-014f-4b36-8273-9b5086afab34
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: bibliographic-sword-sequence-advertisers.trycloudflare.com
-    path: ef8c954e-014f-4b36-8273-9b5086afab34-vm
-- name: Anaer-014-美国 011
-  type: vmess
-  network: ws
-  server: yh3.freeh1.xyz
-  port: 8080
-  uuid: 82cb93a3-65a9-4dac-a2a7-d997b6c26d6a
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: larger-marketing-amounts-skin.trycloudflare.com
-    path: 82cb93a3-65a9-4dac-a2a7-d997b6c26d6a-vm
-- name: Anaer-015-其他 002
-  type: vmess
-  network: ws
-  server: cfcdn1.sanfencdn9.com
-  port: 2086
-  uuid: 3f09c198-da80-44ce-a72b-40bc600b2321
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: us77SmSk86j.fzbqfrse.xyz
-    path: /video/Z7qdcrAGRw
-- name: Anaer-016-加拿大 001
-  type: vmess
-  network: ws
-  server: 108.181.23.161
-  port: 8080
-  uuid: 969f1909-c0d3-4c30-813d-3aec5c838b7d
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: internet.life.com.by
-    path: /1IKYjV0r/
-- name: Anaer-017-美国 012
-  type: vmess
-  network: ws
-  server: 162.159.134.23
-  port: 8080
-  uuid: 9b196b50-37f2-4f4b-b175-06273adc6207
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: championship-bidding-oxygen-brochure.trycloudflare.com
-    path: 9b196b50-37f2-4f4b-b175-06273adc6207-vm
-- name: Anaer-018-美国 013
-  type: vmess
-  network: http
-  server: 134.122.41.160
-  port: 3389
-  uuid: 9c050a86-d612-48f1-ec32-e573df08a1b7
-  tls: false
-  alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /
-- name: Anaer-019-美国 014
-  type: vmess
-  network: ws
-  server: 23.227.38.23
-  port: 8080
-  uuid: 34c0bb5e-c120-432d-9c58-bd7d82c7397b
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: uh-lawyers-instruments-kernel.trycloudflare.com
-    path: 34c0bb5e-c120-432d-9c58-bd7d82c7397b-vm
-- name: Anaer-020-美国 015
-  type: vmess
-  network: ws
-  server: 162.159.130.208
-  port: 8080
-  uuid: 55021a7c-bd6c-418e-be95-ceac8ba27b45
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: widescreen-instruction-breakdown-postage.trycloudflare.com
-    path: 55021a7c-bd6c-418e-be95-ceac8ba27b45-vm
-- name: Anaer-021-美国 016
-  type: vmess
-  network: http
-  server: 51.159.155.52
-  port: 3389
-  uuid: 9c050a86-d612-48f1-ec32-e573df08a1b7
-  tls: false
-  alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /
-- name: Anaer-022-罗马尼亚 001
-  type: vmess
-  network: http
-  server: 45.82.31.164
-  port: 3389
-  uuid: 9c050a86-d612-48f1-ec32-e573df08a1b7
-  tls: false
-  alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /
-- name: Anaer-023-美国 017
-  type: vmess
-  network: ws
-  server: 162.159.5.6
-  port: 8080
-  uuid: d9c5ec6a-a8d8-4732-8447-56fbd2f93e96
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: pcs-referenced-camera-concerns.trycloudflare.com
-    path: d9c5ec6a-a8d8-4732-8447-56fbd2f93e96-vm
-- name: Anaer-024-美国 018
-  type: vmess
-  network: ws
-  server: russia.com
-  port: 8880
-  uuid: 6658a3a6-225a-4d33-a5d2-82cfde565b4e
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ssrsub.v03.ssrsub.com
-    path: /api/v3/download.getFile
-- name: Anaer-025-美国 019
-  type: vmess
-  network: ws
-  server: yh2.freeh1.xyz
-  port: 8080
-  uuid: d9c5ec6a-a8d8-4732-8447-56fbd2f93e96
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: pcs-referenced-camera-concerns.trycloudflare.com
-    path: d9c5ec6a-a8d8-4732-8447-56fbd2f93e96-vm
-- name: Anaer-026-美国 020
-  type: vmess
-  network: ws
-  server: 172.67.116.48
-  port: 80
-  uuid: 22a13aa2-4854-44cb-e090-ec71ab84b1ff
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: wap.hostmjj.com
-    path: /
-- name: Anaer-027-中国 001
-  type: vmess
-  network: ws
-  server: yh1.dtku41.xyz
-  port: 8080
-  uuid: 34c0bb5e-c120-432d-9c58-bd7d82c7397b
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: uh-lawyers-instruments-kernel.trycloudflare.com
-    path: 34c0bb5e-c120-432d-9c58-bd7d82c7397b-vm
-- name: Anaer-028-中国 002
-  type: vmess
-  network: ws
-  server: yh2.dtku41.xyz
-  port: 8080
-  uuid: 9258153a-dc97-4e39-9037-009abfc4fed0
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: per-essex-patterns-bowling.trycloudflare.com
-    path: 9258153a-dc97-4e39-9037-009abfc4fed0-vm
-- name: Anaer-029-美国 021
-  type: vmess
-  network: ws
-  server: 104.21.8.157
-  port: 2082
-  uuid: 112ac36f-3f53-4e26-8371-d25c028e1b9a
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: s1c.v2.v001sss.xyz
-    path: /
-- name: Anaer-030-美国 022
-  type: vmess
-  network: ws
-  server: 172.67.130.140
-  port: 2082
-  uuid: 112ac36f-3f53-4e26-8371-d25c028e1b9a
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: s1c.v2.v001sss.xyz
-    path: /
-- name: Anaer-031-其他 003
-  type: vmess
-  network: ws
-  server: hms082.gwdef.sbs
-  port: 443
-  uuid: bc864078-dcf3-4bf4-8dbf-ca9f200b56be
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  skip-cert-verify: false
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: gwdef.sbs
-    path: /linkws
-- name: Anaer-032-美国 023
+      Host: matrix.phonicsindia.mobi
+    path: /
+- name: Anaer-053-美国 027
   type: vmess
   network: ws
-  server: 104.21.234.52
-  port: 80
-  uuid: 7022982f-da4c-48c9-c660-b2315abdcf7e
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: a.prapt1.ir
-    path: /
-- name: Anaer-033-乌克兰 001
-  type: trojan
-  network: ws
-  server: 95.164.33.62
+  server: 169.197.141.159
   port: 443
-  password: 0b1371aa-649d-41dc-9126-338c87936500
-  skip-cert-verify: true
-  sni: sourceforge.net
-  ws-opts:
-    headers:
-      Host: sourceforge.net
-    path: /websocket
-- name: Anaer-034-美国 024
-  type: vmess
-  network: ws
-  server: 104.26.4.57
-  port: 2095
-  uuid: 6658a3a6-225a-4d33-a5d2-82cfde565b4e
-  tls: false
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  skip-cert-verify: false
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: ssrsub.v03.ssrsub.com
-    path: /api/v3/download.getFile
-- name: Anaer-035-其他 004
-  type: vmess
-  network: ws
-  server: 547.rtxconfigz.shop
-  port: 8080
-  uuid: 44e57485-eccc-46ef-808f-cd17ac810018
-  servername: node4.rtxconfigz.com
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: node4.rtxconfigz.com
+      Host: avgobeat.org
     path: /
-- name: 0xRadikal-001-NL 🇳🇱 | @Raydikalx | 06A9B0
+- name: Anaer-054-美国 028
+  type: vmess
+  network: ws
+  server: news.zoom.us
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  skip-cert-verify: false
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+    path: /
+- name: 0xRadikal-001-NL 🇳🇱 | @Raydikalx | 8B260B
   server: 171.22.183.158
   port: 42848
   type: hysteria2
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   sni: 171.22.183.158
-- name: 0xRadikal-002-NL 🇳🇱 | @Raydikalx | DE0645
+  skip-cert-verify: true
+- name: 0xRadikal-002-US 🇺🇸 | @Raydikalx | 97C52D
+  server: 179.254.94.184
+  port: 8443
+  type: hysteria2
+  password: 0b396097d052915ef304b40d2bda6a2d
+  skip-cert-verify: true
+- name: 0xRadikal-003-US 🇺🇸 | @Raydikalx | 75666C
+  server: 179.254.94.184
+  port: 8443
+  type: hysteria2
+  password: 0b396097d052915ef304b40d2bda6a2d
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 0xRadikal-004-NL 🇳🇱 | @Raydikalx | DE0645
   server: 93.119.195.207
   port: 443
   type: hysteria2
   password: 0d4fee0a-feb3-47c9-96d8-b44cd0d0969d:0d4fee0a-feb3-47c9-96d8-b44cd0d0969d
   sni: nl.minon.pro
   skip-cert-verify: true
-- name: 0xRadikal-003-FR 🇫🇷 | @Raydikalx | E1FB44
+- name: 0xRadikal-005-FR 🇫🇷 | @Raydikalx | E1FB44
   server: 82.24.142.18
   port: 443
   type: hysteria2
   password: 0debbafb-d40b-43ec-81e8-1d2566d714c1
   sni: fr3.umarketvpn.pro
   skip-cert-verify: true
-- name: 0xRadikal-004-US 🇺🇸 | @Raydikalx | 137441
-  server: img.chesslore.wiki
+- name: 0xRadikal-006-RU 🇷🇺 | @Raydikalx | D51411
+  server: 188.225.83.219
   port: 443
   type: hysteria2
-  password: 106a7dd1-8701-4016-82fb-eb75226390ff
-- name: 0xRadikal-005-KR 🇰🇷 | @Raydikalx | A88C94
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  sni: www.godotengine.org
+  skip-cert-verify: true
+- name: 0xRadikal-007-KR 🇰🇷 | @Raydikalx | A88C94
   server: 132.226.226.189
   port: 50160
   type: hysteria2
   password: 1671a252e2a97dc2bda4e515475931da
   skip-cert-verify: true
-- name: 0xRadikal-006-KR 🇰🇷 | @Raydikalx | 0768C2
+- name: 0xRadikal-008-KR 🇰🇷 | @Raydikalx | 0768C2
   server: 132.226.226.189
   port: 50160
   type: hysteria2
   password: 1671a252e2a97dc2bda4e515475931da
   sni: 132.226.226.189
   skip-cert-verify: true
-- name: 0xRadikal-007-KR 🇰🇷 | @Raydikalx | 164261
+- name: 0xRadikal-009-KR 🇰🇷 | @Raydikalx | 164261
   server: 132.226.226.189
   port: 50160
   type: hysteria2
   password: 1671a252e2a97dc2bda4e515475931da
   sni: www.bing.com
   skip-cert-verify: true
-- name: 0xRadikal-008-KR 🇰🇷 | @Raydikalx | 8BCD40
+- name: 0xRadikal-010-KR 🇰🇷 | @Raydikalx | 8BCD40
   server: 152-69-231-175.liao.kdns.fr
   port: 50160
   type: hysteria2
   password: 1beb216e3f60aea9555dae60d219a5ca
   skip-cert-verify: true
-- name: 0xRadikal-010-KR 🇰🇷 | @Raydikalx | F483B0
+- name: 0xRadikal-012-KR 🇰🇷 | @Raydikalx | F483B0
   server: 152-69-231-175.liao.kdns.fr
   port: 50160
   type: hysteria2
   password: 1beb216e3f60aea9555dae60d219a5ca
   sni: 152-69-231-175.liao.kdns.fr
   skip-cert-verify: true
-- name: 0xRadikal-011-KR 🇰🇷 | @Raydikalx | D65BE2
+- name: 0xRadikal-013-KR 🇰🇷 | @Raydikalx | D65BE2
   server: 152.69.231.175
   port: 50160
   type: hysteria2
   password: 1beb216e3f60aea9555dae60d219a5ca
   skip-cert-verify: true
-- name: 0xRadikal-012-KR 🇰🇷 | @Raydikalx | 3B7259
+- name: 0xRadikal-014-KR 🇰🇷 | @Raydikalx | 95FDD5
+  server: 152.69.231.175
+  port: 50160
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: 152-69-231-175.liao.kdns.fr
+  skip-cert-verify: true
+- name: 0xRadikal-015-KR 🇰🇷 | @Raydikalx | 3B7259
   server: 152.69.231.175
   port: 50160
   type: hysteria2
   password: 1beb216e3f60aea9555dae60d219a5ca
   sni: 152.69.231.175
   skip-cert-verify: true
-- name: 0xRadikal-013-KR 🇰🇷 | @Raydikalx | 1592FD
+- name: 0xRadikal-016-KR 🇰🇷 | @Raydikalx | A70CD7
+  server: 152.67.200.82
+  port: 50160
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  skip-cert-verify: true
+- name: 0xRadikal-017-KR 🇰🇷 | @Raydikalx | 1592FD
   server: 152.67.200.82
   port: 50160
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   sni: 152-67-200-82.liao.kdns.fr
   skip-cert-verify: true
-- name: 0xRadikal-014-KR 🇰🇷 | @Raydikalx | D47DA7
-  server: 152.67.200.82
-  port: 50160
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: 152.67.200.82
-  skip-cert-verify: true
-- name: 0xRadikal-015-KR 🇰🇷 | @Raydikalx | 6453D5
+- name: 0xRadikal-018-KR 🇰🇷 | @Raydikalx | 6453D5
   server: 152.67.200.82
   port: 50160
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   sni: css.rbxcdn.com
   skip-cert-verify: true
-- name: 0xRadikal-016-KR 🇰🇷 | @Raydikalx | 71E351
+- name: 0xRadikal-019-KR 🇰🇷 | @Raydikalx | 71E351
   server: 152.67.200.82
   port: 50160
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   sni: google.com
   skip-cert-verify: true
-- name: 0xRadikal-017-KR 🇰🇷 | @Raydikalx | 03CB70
+- name: 0xRadikal-020-KR 🇰🇷 | @Raydikalx | 03CB70
   server: 152.67.200.82
   port: 50160
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   sni: speedtest.tinkoff.ru
   skip-cert-verify: true
-- name: 0xRadikal-018-KR 🇰🇷 | @Raydikalx | C35D55
+- name: 0xRadikal-021-KR 🇰🇷 | @Raydikalx | 289932
   server: 152.67.200.82
   port: 50160
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: vk.com
+  sni: t.me
   skip-cert-verify: true
-- name: 0xRadikal-019-KR 🇰🇷 | @Raydikalx | 74FAD1
+- name: 0xRadikal-022-KR 🇰🇷 | @Raydikalx | 706B1E
   server: 152.67.200.82
   port: 50160
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: whatsapp.com
+  sni: www.bing.com
   skip-cert-verify: true
-- name: 0xRadikal-020-RU 🇷🇺 | @Raydikalx | CA3FA1
+- name: 0xRadikal-023-RU 🇷🇺 | @Raydikalx | F6DA23
   server: 103.88.243.142
   port: 11592
   type: hysteria2
   password: 41edb44c8e
-  sni: 103.88.243.142
+  sni: srv-17e124.21freedom.net
   skip-cert-verify: true
-- name: 0xRadikal-021-US 🇺🇸 | @Raydikalx | 0C0CBF
+- name: 0xRadikal-024-US 🇺🇸 | @Raydikalx | 0C0CBF
   server: 47.89.232.46
   port: 8443
   type: hysteria2
   password: 4afd4e1b1b0edd429b10d800a1cf64a7
   skip-cert-verify: true
-- name: 0xRadikal-022-US 🇺🇸 | @Raydikalx | 641F3D
+- name: 0xRadikal-025-US 🇺🇸 | @Raydikalx | 641F3D
   server: 47.89.232.46
   port: 8443
   type: hysteria2
   password: 4afd4e1b1b0edd429b10d800a1cf64a7
   sni: hysteria2.local
   skip-cert-verify: true
-- name: 0xRadikal-023-AE 🇦🇪 | @Raydikalx | E6CE35
-  server: 128.254.186.146
+- name: 0xRadikal-028-KR 🇰🇷 | @Raydikalx | 19F6FB
+  server: 54.180.151.71
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 0xRadikal-029-AE 🇦🇪 | @Raydikalx | 8B2708
+  server: 128.254.186.163
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+- name: 0xRadikal-030-AE 🇦🇪 | @Raydikalx | 61E251
+  server: 128.254.186.163
   port: 13337
   type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   skip-cert-verify: true
-- name: 0xRadikal-024-AE 🇦🇪 | @Raydikalx | 52C861
+- name: 0xRadikal-031-AE 🇦🇪 | @Raydikalx | 250E28
+  server: 128.254.186.163
+  port: 13337
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 0xRadikal-032-AE 🇦🇪 | @Raydikalx | 52C861
   server: 128.254.186.213
   port: 13337
   type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   skip-cert-verify: true
-- name: 0xRadikal-025-AE 🇦🇪 | @Raydikalx | 0EA658
-  server: 128.254.186.38
+- name: 0xRadikal-033-AE 🇦🇪 | @Raydikalx | 5DFE8D
+  server: 128.254.186.213
   port: 13337
   type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-- name: 0xRadikal-026-AE 🇦🇪 | @Raydikalx | A5863A
-  server: 128.254.186.57
-  port: 13337
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-- name: 0xRadikal-027-AE 🇦🇪 | @Raydikalx | 0E631E
-  server: 128.254.186.82
-  port: 13337
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 128.254.186.213
   skip-cert-verify: true
-- name: 0xRadikal-028-AE 🇦🇪 | @Raydikalx | 973029
-  server: 128.254.186.82
-  port: 13337
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: 128.254.186.82
-  skip-cert-verify: true
-- name: 0xRadikal-029-JP 🇯🇵 | @Raydikalx | C0D9CF
-  server: 135.149.36.252
-  port: 3488
-  type: hysteria2
-  password: ae0bdd0d-4269-40df-a263-d3bbebb21ab0
-  sni: admin.blob.core.windows.net
-  skip-cert-verify: true
-- name: 0xRadikal-030-US 🇺🇸 | @Raydikalx | C9EBFC
-  server: 38.76.150.108
-  port: 36712
-  type: hysteria2
-  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
-  skip-cert-verify: true
-- name: 0xRadikal-031-HK 🇭🇰 | @Raydikalx | E6A2D1
-  server: 31.57.248.176
-  port: 50160
-  type: hysteria2
-  password: b0917015b656b3dd2286b5633af0c5c1
-  skip-cert-verify: true
-- name: V2RayAggregator-001-🇺🇸US-185.230.230.18-0112 | 182.713MB
+- name: V2RayAggregator-001-🇺🇸US-185.230.230.18-0131 | 248.655MB
   server: 185.230.230.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-002-🇺🇸US-45.86.51.18-0115 | 148.873MB
+- name: V2RayAggregator-002-🇺🇸US-45.86.51.18-0125 | 243.425MB
   server: 45.86.51.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-003-🇺🇸US-193.151.163.18-0117 | 127.476MB
-  server: 193.151.163.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-004-🇺🇸US-193.151.160.9-0114 | 123.268MB
-  server: 193.151.160.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-005-🇺🇸US-137.184.89.151-0116 | 122.42MB
+- name: V2RayAggregator-003-🇺🇸US-137.184.89.151-0126 | 168.976MB
   server: 137.184.89.151
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-006-🇺🇸US-84.20.27.183-0118 | 112.323MB
-  server: 84.20.27.183
+- name: V2RayAggregator-004-🇺🇸US-193.151.160.9-0128 | 168.607MB
+  server: 193.151.160.9
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-007-🇺🇸US-193.151.160.18-0119 | 111.888MB
+- name: V2RayAggregator-005-🇺🇸US-193.151.163.18-0130 | 166.306MB
+  server: 193.151.163.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: V2RayAggregator-006-🇺🇸US-193.151.160.18-0136 | 158.56MB
   server: 193.151.160.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-008-🇬🇧GB-185.176.206.9-0170 | 89.071MB
-  server: 185.176.206.9
+- name: V2RayAggregator-007-🇺🇸US-84.20.27.183-0127 | 136.981MB
+  server: 84.20.27.183
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-009-AE-151.241.19.36-0127 | 88.56MB
+- name: V2RayAggregator-008-RELAY-172.67.172.155-1197 | 123.795MB
+  server: cf.090227.xyz
+  port: 443
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: V2RayAggregator-009-AE-151.241.19.36-0140 | 114.376MB
   server: 151.241.19.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-010-🇨🇦CA-137.184.174.93-0182 | 88.089MB
-  server: 137.184.174.93
+- name: V2RayAggregator-010-🇳🇱NL-108.181.122.170-0520 | 110.87MB
+  server: 108.181.122.170
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+- name: V2RayAggregator-011-🇬🇧GB-185.176.206.9-0135 | 106.191MB
+  server: 185.176.206.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: V2RayAggregator-012-🇬🇧GB-82.38.31.201-0519 | 104.325MB
+  server: 82.38.31.201
   port: 8080
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: V2RayAggregator-011-AE-151.241.19.29-0124 | 85.613MB
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: V2RayAggregator-013-🇬🇧GB-82.38.31.214-0150 | 103.857MB
+  server: 82.38.31.214
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: V2RayAggregator-014-🇬🇧GB-82.38.31.212-0159 | 103.578MB
+  server: 82.38.31.212
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: V2RayAggregator-015-AE-151.241.19.29-0138 | 102.116MB
   server: 151.241.19.29
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-012-🇬🇧GB-82.38.31.190-0153 | 85.423MB
-  server: 82.38.31.190
+- name: V2RayAggregator-016-🇬🇧GB-82.38.31.191-0142 | 101.002MB
+  server: 82.38.31.191
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: V2RayAggregator-013-🇳🇱NL-108.181.124.226-0123 | 82.237MB
+- name: V2RayAggregator-017-🇳🇱NL-193.29.139.198-0146 | 100.563MB
+  server: 193.29.139.198
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: V2RayAggregator-018-🇬🇧GB-82.38.31.184-0195 | 100.302MB
+  server: 82.38.31.184
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: V2RayAggregator-019-🇬🇧GB-82.38.31.213-0161 | 100.302MB
+  server: 82.38.31.213
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: V2RayAggregator-020-🇳🇱NL-108.181.124.226-0193 | 100.085MB
   server: 108.181.124.226
   port: 443
   type: ss
   cipher: chacha20-ietf-poly1305
   password: 6daLqV3AjUb3
-- name: V2RayAggregator-014-🇬🇧GB-82.38.31.192-0143 | 80.02MB
-  server: 82.38.31.192
+- name: V2RayAggregator-021-🇬🇧GB-82.38.31.194-0141 | 99.526MB
+  server: 82.38.31.194
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: V2RayAggregator-015-🇬🇧GB-82.38.31.210-0128 | 79.171MB
-  server: 82.38.31.210
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: V2RayAggregator-016-🇬🇧GB-82.38.31.217-0209 | 78.982MB
-  server: 82.38.31.217
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: V2RayAggregator-017-🇺🇸US-172.111.36.123-0159 | 78.155MB
-  server: 172.111.36.123
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-018-IT-202.50.253.27-0142 | 77.971MB
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-019-🇬🇧GB-82.38.31.187-0156 | 77.84MB
-  server: 82.38.31.187
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: V2RayAggregator-020-🇬🇧GB-82.38.31.216-0165 | 77.736MB
-  server: 82.38.31.216
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: V2RayAggregator-021-🇳🇱NL-193.29.139.147-0177 | 77.501MB
-  server: 193.29.139.147
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: V2RayAggregator-022-🇬🇧GB-82.38.31.189-0261 | 77.243MB
-  server: 82.38.31.189
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: V2RayAggregator-023-🇬🇧GB-82.38.31.206-0173 | 76.351MB
+- name: V2RayAggregator-022-🇬🇧GB-82.38.31.206-0139 | 98.719MB
   server: 82.38.31.206
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: V2RayAggregator-024-🇺🇸US-38.121.43.18-0121 | 75.529MB
-  server: 38.121.43.18
-  port: 19999
+- name: V2RayAggregator-023-🇬🇧GB-82.38.31.216-0186 | 98.635MB
+  server: 82.38.31.216
+  port: 8080
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: V2RayAggregator-025-IT-202.50.253.99-0149 | 75.234MB
-  server: 202.50.253.99
-  port: 19999
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: V2RayAggregator-024-🇳🇱NL-193.29.139.168-0147 | 98.342MB
+  server: 193.29.139.168
+  port: 8080
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+- name: V2RayAggregator-025-🇬🇧GB-82.38.31.210-0179 | 97.926MB
+  server: 82.38.31.210
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
 - type: vless
   name: BarabamaV2ray-003-🇨🇦CA加拿大丨yoyapai.com
   server: 104.21.70.21
@@ -3622,38 +3584,6 @@ proxies:
   servername: images.ctfassets.net
   sni: images.ctfassets.net
   skip-cert-verify: false
-- type: vless
-  name: BarabamaV2ray-076-🇸🇬SG新加坡丨yoyapai.com
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- type: vless
-  name: BarabamaV2ray-099-❓未知丨yoyapai.com (38)
-  server: dey.lnmarketplace.net
-  port: 443
-  uuid: 3536e1fa-0850-44d1-b123-925ce12476cf
-  udp: true
-  tls: true
-  servername: dey.lnmarketplace.net
-  sni: dey.lnmarketplace.net
-  skip-cert-verify: false
-  alpn:
-  - h2
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /kavir
-    host: dey.lnmarketplace.net
-    mode: stream-one
 - type: vless
   name: BarabamaV2ray-100-🇳🇱NL荷兰丨yoyapai.com (5)
   server: dey.lnmarketplace.net
@@ -3860,6 +3790,38 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- type: vless
+  name: BarabamaV2ray-115-🇺🇸US美國丨yoyapai.com (7)
+  server: cf.090227.xyz
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  udp: true
+  tls: true
+  servername: t1s1.rittbo.kdns.fr
+  sni: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: t1s1.rittbo.kdns.fr
+- type: vless
+  name: BarabamaV2ray-116-🇺🇸US美國丨yoyapai.com (8)
+  server: 162.159.10.87
+  port: 443
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  udp: true
+  tls: true
+  servername: t1s1.rittbo.kdns.fr
+  sni: t1s1.rittbo.kdns.fr
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: t1s1.rittbo.kdns.fr
 - name: Xrayfree-001-èŠ‚ç‚¹æ—¥æœŸï¼š2026-12-13
   type: vless
   server: 79.182.72.1
@@ -4001,92 +3963,85 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: api-v2.adhara.gripe
-- name: Zhuhai-001-DE - zhuhai.uk
-  type: http
-  server: 193.233.75.115
-  port: 443
-  tls: true
-  sni: 193.233.75.115
-  skip-cert-verify: true
-- name: Zhuhai-002-SA - zhuhai.uk
-  type: http
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7131
-  username: 06H2RPJ1FLCT7F1I2H7H6BEMF6K1DAOQCUC66KBP6MDKPETKRJ1IH589I0
-  password: x
-  tls: true
-  sni: by-us-fmt-5-edge-1.bringyour.com
-- name: Zhuhai-003-IL - zhuhai.uk
-  type: http
-  server: 62.90.77.30
-  port: 443
-  tls: true
-  sni: 62.90.77.30
-  skip-cert-verify: true
-- name: Zhuhai-004-FR - zhuhai.uk
-  type: http
-  server: 87.98.174.157
-  port: 6103
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: Zhuhai-005-KR - zhuhai.uk
-  type: http
-  server: by-us-fmt-5-edge-1.bringyour.com
-  port: 7167
-  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
-  password: x
-  tls: true
-  sni: by-us-fmt-5-edge-1.bringyour.com
-- name: Zhuhai-006-DE - zhuhai.uk 02
-  type: http
-  server: 158.173.154.4
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: Zhuhai-007-HK - zhuhai.uk
-  type: http
-  server: fan.240104.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: fan.240104.xyz
-  skip-cert-verify: true
-- name: Zhuhai-008-US - zhuhai.uk
-  type: http
-  server: 138.199.35.206
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: Zhuhai-009-US - zhuhai.uk 02
-  type: http
-  server: 138.199.35.214
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: Zhuhai-010-JP - zhuhai.uk
+- name: Zhuhai-001-NG - zhuhai.uk
   type: vless
-  server: 172.105.197.24
+  server: ec5a2bg.es2.hopnode.icu
   port: 443
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
+  servername: ec5a2bg.es2.hopnode.icu
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  network: grpc
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
   reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+- name: Zhuhai-002-US - zhuhai.uk
+  type: http
+  server: 138.199.35.216
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: Zhuhai-003-US - zhuhai.uk 02
+  type: http
+  server: 149.102.227.91
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: Zhuhai-004-US - zhuhai.uk 03
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-158.46.209.96
+  password: d0rfia3gczd6
+  tls: true
+  sni: brd.superproxy.io
+- name: Zhuhai-005-US - zhuhai.uk 04
+  type: http
+  server: 38.28.185.247
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: Zhuhai-006-US - zhuhai.uk 05
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-92.112.19.77
+  password: 9p27ahf20ga4
+  tls: true
+  skip-cert-verify: true
+- name: Zhuhai-007-US - zhuhai.uk 06
+  type: http
+  server: 138.199.35.216
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: Zhuhai-008-US - zhuhai.uk 07
+  type: http
+  server: 38.28.185.166
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: Zhuhai-009-US - zhuhai.uk 08
+  type: http
+  server: 138.199.35.215
+  port: 9002
+  tls: true
+  sni: 138.199.35.215
+  skip-cert-verify: true
+- name: Zhuhai-010-US - zhuhai.uk 09
+  type: http
+  server: 138.199.35.195
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
 - name: Passcro-001-BE_speednode_0001
   server: 146.70.123.98
   port: 443
@@ -4340,22 +4295,22 @@ proxies:
   server: 202.50.253.81
   type: ss
 - cipher: aes-256-gcm
+  name: Marshall-003-nl|f92b|puddincat07@Telegram
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.27
+  type: ss
+- cipher: aes-256-gcm
+  name: Marshall-004-nl|2d27|puddincat07@Telegram
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+- cipher: aes-256-gcm
   name: Marshall-005-nl|8e6f|puddincat07@Telegram
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
-  type: ss
-- cipher: aes-256-gcm
-  name: Marshall-006-nl|bc46|puddincat07@Telegram
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  type: ss
-- cipher: aes-256-gcm
-  name: Marshall-007-nl|6a01|puddincat07@Telegram
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
   type: ss
 proxy-groups:
 - name: AUTO
@@ -4374,30 +4329,30 @@ proxy-groups:
   - 'NoMoreWalls-012-https://a*******9.com #1'
   - 'NoMoreWalls-013-https://a*******9.com #2'
   - NoMoreWalls-014-🇳🇱 11@shadowsockskeys
-  - NoMoreWalls-015-🇺🇸9@exclavevpn
-  - NoMoreWalls-016-🇯🇵 11@exclavevpn
-  - NoMoreWalls-017-🇯🇵 10@exclavevpn
-  - NoMoreWalls-018-🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - NoMoreWalls-019-برای اتصال دائمی جوین شو🦠 Tele...
-  - NoMoreWalls-020-@OutlineReleasedKey
-  - NoMoreWalls-021-@B2Hub
-  - NoMoreWalls-022-@VPsave
-  - NoMoreWalls-023-🧊1@oneclickvpnkrys
-  - NoMoreWalls-024-🚹97@v2ray_configs_pools
-  - NoMoreWalls-025-Telegram:@v2rayng3
-  - NoMoreWalls-026-@EXPRESSVPN_420
-  - NoMoreWalls-027-@appsooner کانال تلگرام 🕊️
-  - NoMoreWalls-028-💠95@oneclickvpnkeys
-  - NoMoreWalls-029-@canfingV2rayNG
-  - 'NoMoreWalls-030-@OutlineReleasedKey #1'
-  - 'NoMoreWalls-031-@OutlineReleasedKey #2'
-  - NoMoreWalls-032-🚹100@v2ray_configs_pools
-  - NoMoreWalls-033-🇷🇺242326 | ⚡️Telegram = t.me/S...
-  - NoMoreWalls-034-💠44@oneclickvpnkeys
-  - 'NoMoreWalls-035-@OutlineReleasedKey #3'
-  - NoMoreWalls-036-🩵+@Azarakhsh_Proxy+🩷
-  - 'NoMoreWalls-037-@OutlineReleasedKey #4'
-  - 'NoMoreWalls-038-Channel : @Daily_Configs'
+  - 'NoMoreWalls-015-🇩🇪 德国 | DEU #1'
+  - NoMoreWalls-016-🇷🇺12@exclavevpn
+  - NoMoreWalls-017-🇯🇵 11@exclavevpn
+  - NoMoreWalls-018-🇯🇵 10@exclavevpn
+  - NoMoreWalls-019-🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - NoMoreWalls-020-برای اتصال دائمی جوین شو🦠 Tele...
+  - NoMoreWalls-021-@OutlineReleasedKey
+  - NoMoreWalls-022-🇷🇺RU-🚀@VPNine1
+  - NoMoreWalls-023-@B2Hub
+  - NoMoreWalls-024-👁68@oneclickvpnkeys
+  - NoMoreWalls-025-🚹97@v2ray_configs_pools
+  - NoMoreWalls-026-Telegram:@v2rayng3
+  - NoMoreWalls-027-@EXPRESSVPN_420
+  - NoMoreWalls-028-@appsooner کانال تلگرام 🕊️
+  - NoMoreWalls-029-🇸🇬SG-🚀@VPNine1
+  - 'NoMoreWalls-030-@OutlineReleasedKey #2'
+  - NoMoreWalls-031-🇦🇪242828 | ⚡️Telegram = t.me/S...
+  - 'NoMoreWalls-032-@OutlineReleasedKey #3'
+  - NoMoreWalls-033-🚹100@v2ray_configs_pools
+  - 'NoMoreWalls-034-@OutlineReleasedKey #4'
+  - NoMoreWalls-035-🩵+@Azarakhsh_Proxy+🩷
+  - 'NoMoreWalls-036-@OutlineReleasedKey #5'
+  - 'NoMoreWalls-037-Channel : @Daily_Configs'
+  - NoMoreWalls-038-🇯🇵242841 | ⚡️Telegram = t.me/S...
   - NoMoreWalls-039-@prrofile_purple | ViP ⚡
   - NoMoreWalls-040-Telegram@vpnjey
   - 'NoMoreWalls-041-Telegram@vpnjey #1'
@@ -4406,11 +4361,11 @@ proxy-groups:
   - 'NoMoreWalls-044-Telegram@vpnjey #4'
   - 'NoMoreWalls-045-Telegram@vpnjey #5'
   - 'NoMoreWalls-046-Telegram@vpnjey #6'
-  - 'NoMoreWalls-047-@canfingV2rayNG #1'
-  - NoMoreWalls-048-@KAFING_2
-  - 'NoMoreWalls-049-@KAFING_2 #2'
-  - NoMoreWalls-050-💠41@oneclickvpnkeys
-  - 'NoMoreWalls-051-@VPsave #1'
+  - NoMoreWalls-047-@KAFING_2
+  - 'NoMoreWalls-048-@KAFING_2 #2'
+  - 'NoMoreWalls-049-@OutlineReleasedKey #6'
+  - NoMoreWalls-050-@VPsave
+  - NoMoreWalls-051-🇩🇪DE-🚀@VPNine1
   - MetaFetch-001-⚠️ 本组仅作展示·请勿选择
   - MetaFetch-006-🇯🇵 02
   - MetaFetch-007-🇯🇵 03
@@ -4420,137 +4375,137 @@ proxy-groups:
   - MetaFetch-011-🇯🇵 07
   - MetaFetch-012-🇯🇵 08
   - MetaFetch-013-🇹🇼 09
-  - MetaFetch-014-🇯🇵 12
-  - MetaFetch-015-13
-  - MetaFetch-016-14
-  - MetaFetch-017-15
-  - MetaFetch-018-16
-  - MetaFetch-019-17
-  - MetaFetch-020-18
-  - MetaFetch-021-19
-  - MetaFetch-022-20
-  - MetaFetch-023-21
-  - MetaFetch-024-22
-  - MetaFetch-025-🇩🇪 23
-  - MetaFetch-026-🇺🇸 34
-  - MetaFetch-027-🇺🇸 35
-  - MetaFetch-028-🇬🇧 36
-  - MetaFetch-029-🇨🇦 37
-  - MetaFetch-030-🇨🇦 38
-  - MetaFetch-031-🇨🇦 39
-  - MetaFetch-032-🇨🇦 40
-  - MetaFetch-033-🇨🇦 41
-  - MetaFetch-034-42
-  - MetaFetch-035-43
-  - MetaFetch-036-44
-  - MetaFetch-037-🇺🇸 45
-  - MetaFetch-038-🇬🇧 46
-  - MetaFetch-039-🇩🇪 47
-  - MetaFetch-040-🇩🇪 48
-  - MetaFetch-041-🇮🇳 49
-  - MetaFetch-042-🇭🇰 50
-  - MetaFetch-043-🇩🇪 51
-  - MetaFetch-044-🇩🇪 52
-  - Au1rxx-001-hysteria2-2149502289
-  - Au1rxx-002-hysteria2-2149592580
-  - Au1rxx-003-vless-2149593278
-  - Au1rxx-004-vless-2150766547
-  - Au1rxx-005-vless-2149395285
-  - Au1rxx-006-vless-2149466474
-  - Au1rxx-007-vless-2149395281
-  - Au1rxx-008-vless-2149442581
-  - Au1rxx-009-vless-2149465326
-  - Au1rxx-010-vless-2149358498
-  - Au1rxx-011-vless-2149358474
-  - Au1rxx-012-shadowsocks-2149358460
-  - Au1rxx-013-trojan-2149463363
-  - Au1rxx-014-trojan-2150855425
-  - Au1rxx-015-vless-2150513212
-  - Au1rxx-016-vless-2149593283
-  - Au1rxx-018-vless-2149451207
-  - Au1rxx-019-vless-2150462614
-  - Au1rxx-021-vless-2149356368
-  - Au1rxx-022-shadowsocks-2149358502
-  - Au1rxx-024-vless-2150323701
-  - Au1rxx-025-vless-2150462634
-  - Au1rxx-026-vless-2149592588
-  - Au1rxx-029-vless-2150139855
-  - Au1rxx-030-vmess-2149595569
-  - Au1rxx-031-hysteria2-2152761534
-  - Au1rxx-032-trojan-2152772654
-  - Au1rxx-034-vless-2151128965
-  - Au1rxx-035-vless-2150166777
-  - Au1rxx-036-vless-2150513205
-  - Au1rxx-037-vless-2150431055
-  - Au1rxx-038-vless-2150323702
-  - Au1rxx-039-hysteria2-2152788660
-  - Au1rxx-040-shadowsocks-2149358482
-  - Au1rxx-041-trojan-2152878351
+  - MetaFetch-014-🇯🇵 15
+  - MetaFetch-015-16
+  - MetaFetch-016-17
+  - MetaFetch-017-18
+  - MetaFetch-018-19
+  - MetaFetch-019-20
+  - MetaFetch-020-21
+  - MetaFetch-021-22
+  - MetaFetch-022-23
+  - MetaFetch-023-24
+  - MetaFetch-024-25
+  - MetaFetch-025-🇩🇪 26
+  - MetaFetch-026-🇺🇸 38
+  - MetaFetch-027-🇺🇸 39
+  - MetaFetch-028-🇬🇧 40
+  - MetaFetch-029-🇨🇦 41
+  - MetaFetch-030-🇨🇦 42
+  - MetaFetch-031-🇨🇦 43
+  - MetaFetch-032-🇨🇦 44
+  - MetaFetch-033-45
+  - MetaFetch-034-46
+  - MetaFetch-035-47
+  - MetaFetch-036-🇺🇸 48
+  - MetaFetch-037-🇬🇧 49
+  - MetaFetch-038-🇩🇪 50
+  - MetaFetch-039-🇩🇪 51
+  - MetaFetch-040-🇮🇳 52
+  - MetaFetch-041-🇭🇰 53
+  - MetaFetch-042-🇩🇪 54
+  - MetaFetch-043-🇩🇪 55
+  - MetaFetch-044-🇨🇦 56
+  - Au1rxx-001-shadowsocks-2149358502
+  - Au1rxx-002-shadowsocks-2149358452
+  - Au1rxx-003-trojan-2152772654
+  - Au1rxx-004-trojan-2152878351
+  - Au1rxx-005-trojan-2150855425
+  - Au1rxx-006-trojan-2155272478
+  - Au1rxx-007-trojan-2152929222
+  - Au1rxx-008-vless-2153452186
+  - Au1rxx-009-vless-2150462614
+  - Au1rxx-011-vless-2150166777
+  - Au1rxx-012-vless-2149451207
+  - Au1rxx-013-trojan-2152772646
+  - Au1rxx-014-trojan-2155272486
+  - Au1rxx-015-trojan-2152772656
+  - Au1rxx-016-vless-2149442594
+  - Au1rxx-018-vless-2150056223
+  - Au1rxx-019-vless-2152798466
+  - Au1rxx-020-vless-2154901094
+  - Au1rxx-022-vless-2150522614
+  - Au1rxx-023-vless-2149358498
+  - Au1rxx-024-vless-2150223031
+  - Au1rxx-025-vless-2150223043
+  - Au1rxx-026-vmess-2150871484
+  - Au1rxx-027-trojan-2149748081
+  - Au1rxx-028-trojan-2152878350
+  - Au1rxx-029-trojan-2152929224
+  - Au1rxx-030-trojan-2152772652
+  - Au1rxx-031-vless-2155851385
+  - Au1rxx-033-vless-2150726172
+  - Au1rxx-034-vless-2150323701
+  - Au1rxx-035-vless-2149712827
+  - Au1rxx-036-vmess-2153450738
+  - Au1rxx-037-hysteria2-2154233216
+  - Au1rxx-038-hysteria2-2149753977
+  - Au1rxx-039-trojan-2155404670
+  - Au1rxx-040-trojan-2152878344
+  - Au1rxx-041-trojan-2152929221
   - Au1rxx-042-trojan-2152930221
-  - Au1rxx-043-trojan-2150856150
-  - Au1rxx-044-trojan-2149748081
-  - Au1rxx-046-vless-2150485907
-  - Au1rxx-047-vless-2151316934
-  - Au1rxx-048-vless-2150168711
-  - Au1rxx-049-vless-2149712821
-  - Au1rxx-050-vless-2149358472
-  - Au1rxx-051-hysteria2-2076600409
-  - Au1rxx-052-hysteria2-1853341683
-  - Au1rxx-053-hysteria2-1828371224
-  - Au1rxx-054-hysteria2-1923902591
-  - Au1rxx-055-hysteria2-1882963126
-  - Au1rxx-056-hysteria2-1832765391
-  - Au1rxx-057-hysteria2-2074642000
-  - Au1rxx-058-shadowsocks-2152511838
-  - Au1rxx-059-shadowsocks-1959021485
-  - Au1rxx-060-shadowsocks-1959070401
-  - Au1rxx-061-shadowsocks-2049963432
-  - Au1rxx-062-trojan-2150856149
-  - Au1rxx-063-vless-2076631912
-  - Au1rxx-064-vless-2021093404
-  - Au1rxx-065-vless-2046935360
-  - Au1rxx-066-vless-2074696660
-  - Au1rxx-067-vless-2041509429
+  - Au1rxx-043-vless-2155851387
+  - Au1rxx-045-vless-2154895438
+  - Au1rxx-046-vless-2155457302
+  - Au1rxx-047-vless-2149356368
+  - Au1rxx-048-vless-2153980037
+  - Au1rxx-049-vless-2150431055
+  - Au1rxx-050-vless-2153651708
+  - Au1rxx-051-vless-2154593398
+  - Au1rxx-052-hysteria2-2157327418
+  - Au1rxx-053-hysteria2-2155586845
+  - Au1rxx-054-hysteria2-2157511691
+  - Au1rxx-055-shadowsocks-2157496598
+  - Au1rxx-057-trojan-2155585579
+  - Au1rxx-058-vless-2157445204
+  - Au1rxx-059-vless-2155869745
+  - Au1rxx-060-vless-2157511686
+  - Au1rxx-061-vless-2155851388
+  - Au1rxx-062-vless-2152876295
+  - Au1rxx-063-vless-2156236093
+  - Au1rxx-064-vless-2156234571
+  - Au1rxx-065-vless-2149712821
+  - Au1rxx-066-vless-2151136934
   - free18-001-每天更新，请加电报群防止失联
   - free18-002-电报群：t.me/vvkj11
-  - free18-003-日期：12-12
+  - free18-003-日期：12-13
   - free18-004-免费VPN：tt.vg/FJOE2Mm
-  - free18-005-🇭🇰_香港 (3)
-  - free18-006-🇩🇴_多米尼加共和国
-  - free18-007-🇯🇵_日本
-  - free18-008-🇮🇳_印度
-  - free18-009-🇮🇳_印度 (2)
-  - free18-010-🇺🇸_美国 (7)
-  - free18-012-🇨🇭_瑞士
-  - free18-013-🇮🇳_印度 (3)
-  - free18-014-🇺🇦_乌克兰
-  - free18-015-🇷🇺_俄罗斯 (18)
-  - free18-016-🇷🇺_俄罗斯 (19)
-  - free18-017-🇷🇺_俄罗斯 (23)
-  - free18-018-🇷🇺_俄罗斯 (28)
-  - free18-019-🇷🇺_俄罗斯 (30)
-  - free18-020-🇷🇺_俄罗斯 (32)
-  - free18-021-🇷🇺_俄罗斯 (33)
-  - free18-022-🇺🇸_美国 (16)
-  - free18-023-🇺🇸_美国 (17)
-  - free18-024-🇦🇲_亚美尼亚
-  - free18-025-🇺🇸_美国 (18)
-  - free18-026-🇺🇸_美国 (21)
-  - free18-027-🇺🇸_美国 (24)
-  - free18-028-🇸🇪_瑞典 (5)
-  - free18-029-🇷🇺_俄罗斯 (78)
-  - free18-030-🇩🇪_德国 (21)
-  - free18-031-🇺🇸_美国 (30)
-  - free18-032-🇺🇸_美国 (31)
-  - free18-033-🇺🇸_美国 (33)
-  - free18-034-🇷🇺_俄罗斯 (113)
-  - free18-035-🇷🇺_俄罗斯 (115)
-  - free18-036-🇩🇪_德国
-  - free18-037-🇧🇷_巴西
-  - free18-038-🇸🇨_塞舌尔
-  - free18-039-🇩🇪_德国 (4)
-  - free18-040-🇺🇸_美国 (3)
-  - free18-041-🇫🇷_法国
+  - free18-005-塞舌尔
+  - free18-006-塞舌尔 (2)
+  - free18-007-日本
+  - free18-008-韩国
+  - free18-009-荷兰 (3)
+  - free18-010-美国 (86)
+  - free18-011-荷兰 (5)
+  - free18-012-塞舌尔 (3)
+  - free18-013-塞舌尔 (4)
+  - free18-014-塞舌尔 (5)
+  - free18-015-俄罗斯 (3)
+  - free18-016-俄罗斯 (4)
+  - free18-017-塞舌尔 (7)
+  - free18-018-俄罗斯 (6)
+  - free18-020-俄罗斯 (8)
+  - free18-021-俄罗斯 (10)
+  - free18-023-俄罗斯 (12)
+  - free18-024-俄罗斯 (13)
+  - free18-025-俄罗斯 (14)
+  - free18-026-俄罗斯 (15)
+  - free18-027-德国 (3)
+  - free18-028-俄罗斯 (16)
+  - free18-029-荷兰 (6)
+  - free18-030-荷兰 (7)
+  - free18-031-荷兰 (8)
+  - free18-032-荷兰 (9)
+  - free18-033-荷兰 (10)
+  - free18-034-荷兰 (12)
+  - free18-035-荷兰 (13)
+  - free18-037-爱沙尼亚
+  - free18-038-爱沙尼亚 (2)
+  - free18-039-德国 (4)
+  - free18-040-德国 (7)
+  - free18-041-德国 (8)
+  - free18-044-塞舌尔 (10)
+  - free18-045-美国 (91)
   - Barabama-001-🇹🇼TW台湾丨yoyapai.com
   - Barabama-002-🇹🇼TW台湾丨yoyapai.com (2)
   - Barabama-003-❓未知丨yoyapai.com
@@ -4565,7 +4520,6 @@ proxy-groups:
   - Barabama-022-🇮🇹IT意大利丨yoyapai.com (7)
   - Barabama-030-🇮🇹IT意大利丨yoyapai.com (11)
   - Barabama-069-🇭🇰HK香港丨yoyapai.com (2)
-  - Barabama-070-🇪🇸ES西班牙丨yoyapai.com
   - Barabama-071-🇭🇺HU匈牙利丨yoyapai.com
   - Barabama-072-🇱🇹LT立陶宛丨yoyapai.com
   - Barabama-073-FR法國丨yoyapai.com
@@ -4586,136 +4540,135 @@ proxy-groups:
   - Barabama-088-🇳🇱NL荷兰丨yoyapai.com (4)
   - Barabama-089-🇪🇪EE爱沙尼亚丨yoyapai.com
   - Barabama-090-🇫🇮FI芬兰丨yoyapai.com
-  - ermaozi-015-@V2ray_Alpha🫑 5
-  - ermaozi-017-@OutlineReleasedKey
-  - ermaozi-019-236
-  - ermaozi-021-🪔2@oneclickvpnkeys
-  - ermaozi-022-🪔3@oneclickvpnkeys
-  - ermaozi-023-🪔5@oneclickvpnkeys
-  - ermaozi-024-🪔7@oneclickvpnkeys
-  - ermaozi-029-🇸🇬SG-🚀@VPNine1
-  - ermaozi-030-🇰🇷KR-🚀@VPNine1
-  - 'ermaozi-032-@OutlineReleasedKey #3'
-  - 'ermaozi-033-@OutlineReleasedKey #4'
-  - ermaozi-035-📟100@oneclickvpnkeys
-  - ermaozi-041-Telegram@vpnjey
-  - ermaozi-051-@ICV2RAY
-  - ermaozi-054-🪔12@oneclickvpnkeys
-  - 'ermaozi-055-@OutlineReleasedKey #7'
-  - ermaozi-056-@vpnbaz
-  - ermaozi-057-📟45@oneclickvpnkeys
-  - ermaozi-058-🪔62@oneclickvpnkeys
-  - ermaozi-059-🪔61@oneclickvpnkeys
-  - 'ermaozi-060-@OutlineReleasedKey #9'
-  - 'ermaozi-061-@confiig_hub #1'
-  - ermaozi-062-برای اتصال دائمی جوین شو🫟 Tele...
-  - 'ermaozi-063-Telegram@vpnjey #8'
-  - 'ermaozi-064-Telegram@vpnjey #9'
-  - 'ermaozi-065-Telegram@vpnjey #10'
-  - 'ermaozi-066-Telegram@vpnjey #11'
-  - 'ermaozi-067-Telegram@vpnjey #12'
-  - 'ermaozi-068-Telegram@vpnjey #13'
-  - 'ermaozi-069-Telegram@vpnjey #14'
-  - 'ermaozi-070-Telegram@vpnjey #15'
-  - 'ermaozi-071-Telegram@vpnjey #16'
-  - 'ermaozi-072-Telegram@vpnjey #17'
-  - ermaozi-073-🏳[www.v2nodes.com] vless-
-  - ermaozi-074-🇦🇪[www.v2nodes.com] vless-AE-1...
-  - Anaer-001-美国 001
-  - Anaer-002-土耳其 001
-  - Anaer-003-美国 002
-  - Anaer-004-美国 003
-  - Anaer-005-美国 004
-  - Anaer-006-美国 005
-  - Anaer-007-美国 006
-  - Anaer-008-其他 001
-  - Anaer-009-美国 007
-  - Anaer-010-法国 001
-  - Anaer-011-美国 008
-  - Anaer-012-美国 009
-  - Anaer-013-美国 010
-  - Anaer-014-美国 011
-  - Anaer-015-其他 002
-  - Anaer-016-加拿大 001
-  - Anaer-017-美国 012
-  - Anaer-018-美国 013
-  - Anaer-019-美国 014
-  - Anaer-020-美国 015
-  - Anaer-021-美国 016
-  - Anaer-022-罗马尼亚 001
-  - Anaer-023-美国 017
-  - Anaer-024-美国 018
-  - Anaer-025-美国 019
-  - Anaer-026-美国 020
-  - Anaer-027-中国 001
-  - Anaer-028-中国 002
-  - Anaer-029-美国 021
-  - Anaer-030-美国 022
-  - Anaer-031-其他 003
-  - Anaer-032-美国 023
-  - Anaer-033-乌克兰 001
-  - Anaer-034-美国 024
-  - Anaer-035-其他 004
-  - 0xRadikal-001-NL 🇳🇱 | @Raydikalx | 06A9B0
-  - 0xRadikal-002-NL 🇳🇱 | @Raydikalx | DE0645
-  - 0xRadikal-003-FR 🇫🇷 | @Raydikalx | E1FB44
-  - 0xRadikal-004-US 🇺🇸 | @Raydikalx | 137441
-  - 0xRadikal-005-KR 🇰🇷 | @Raydikalx | A88C94
-  - 0xRadikal-006-KR 🇰🇷 | @Raydikalx | 0768C2
-  - 0xRadikal-007-KR 🇰🇷 | @Raydikalx | 164261
-  - 0xRadikal-008-KR 🇰🇷 | @Raydikalx | 8BCD40
-  - 0xRadikal-010-KR 🇰🇷 | @Raydikalx | F483B0
-  - 0xRadikal-011-KR 🇰🇷 | @Raydikalx | D65BE2
-  - 0xRadikal-012-KR 🇰🇷 | @Raydikalx | 3B7259
-  - 0xRadikal-013-KR 🇰🇷 | @Raydikalx | 1592FD
-  - 0xRadikal-014-KR 🇰🇷 | @Raydikalx | D47DA7
-  - 0xRadikal-015-KR 🇰🇷 | @Raydikalx | 6453D5
-  - 0xRadikal-016-KR 🇰🇷 | @Raydikalx | 71E351
-  - 0xRadikal-017-KR 🇰🇷 | @Raydikalx | 03CB70
-  - 0xRadikal-018-KR 🇰🇷 | @Raydikalx | C35D55
-  - 0xRadikal-019-KR 🇰🇷 | @Raydikalx | 74FAD1
-  - 0xRadikal-020-RU 🇷🇺 | @Raydikalx | CA3FA1
-  - 0xRadikal-021-US 🇺🇸 | @Raydikalx | 0C0CBF
-  - 0xRadikal-022-US 🇺🇸 | @Raydikalx | 641F3D
-  - 0xRadikal-023-AE 🇦🇪 | @Raydikalx | E6CE35
-  - 0xRadikal-024-AE 🇦🇪 | @Raydikalx | 52C861
-  - 0xRadikal-025-AE 🇦🇪 | @Raydikalx | 0EA658
-  - 0xRadikal-026-AE 🇦🇪 | @Raydikalx | A5863A
-  - 0xRadikal-027-AE 🇦🇪 | @Raydikalx | 0E631E
-  - 0xRadikal-028-AE 🇦🇪 | @Raydikalx | 973029
-  - 0xRadikal-029-JP 🇯🇵 | @Raydikalx | C0D9CF
-  - 0xRadikal-030-US 🇺🇸 | @Raydikalx | C9EBFC
-  - 0xRadikal-031-HK 🇭🇰 | @Raydikalx | E6A2D1
-  - V2RayAggregator-001-🇺🇸US-185.230.230.18-0112 | 182.713MB
-  - V2RayAggregator-002-🇺🇸US-45.86.51.18-0115 | 148.873MB
-  - V2RayAggregator-003-🇺🇸US-193.151.163.18-0117 | 127.476MB
-  - V2RayAggregator-004-🇺🇸US-193.151.160.9-0114 | 123.268MB
-  - V2RayAggregator-005-🇺🇸US-137.184.89.151-0116 | 122.42MB
-  - V2RayAggregator-006-🇺🇸US-84.20.27.183-0118 | 112.323MB
-  - V2RayAggregator-007-🇺🇸US-193.151.160.18-0119 | 111.888MB
-  - V2RayAggregator-008-🇬🇧GB-185.176.206.9-0170 | 89.071MB
-  - V2RayAggregator-009-AE-151.241.19.36-0127 | 88.56MB
-  - V2RayAggregator-010-🇨🇦CA-137.184.174.93-0182 | 88.089MB
-  - V2RayAggregator-011-AE-151.241.19.29-0124 | 85.613MB
-  - V2RayAggregator-012-🇬🇧GB-82.38.31.190-0153 | 85.423MB
-  - V2RayAggregator-013-🇳🇱NL-108.181.124.226-0123 | 82.237MB
-  - V2RayAggregator-014-🇬🇧GB-82.38.31.192-0143 | 80.02MB
-  - V2RayAggregator-015-🇬🇧GB-82.38.31.210-0128 | 79.171MB
-  - V2RayAggregator-016-🇬🇧GB-82.38.31.217-0209 | 78.982MB
-  - V2RayAggregator-017-🇺🇸US-172.111.36.123-0159 | 78.155MB
-  - V2RayAggregator-018-IT-202.50.253.27-0142 | 77.971MB
-  - V2RayAggregator-019-🇬🇧GB-82.38.31.187-0156 | 77.84MB
-  - V2RayAggregator-020-🇬🇧GB-82.38.31.216-0165 | 77.736MB
-  - V2RayAggregator-021-🇳🇱NL-193.29.139.147-0177 | 77.501MB
-  - V2RayAggregator-022-🇬🇧GB-82.38.31.189-0261 | 77.243MB
-  - V2RayAggregator-023-🇬🇧GB-82.38.31.206-0173 | 76.351MB
-  - V2RayAggregator-024-🇺🇸US-38.121.43.18-0121 | 75.529MB
-  - V2RayAggregator-025-IT-202.50.253.99-0149 | 75.234MB
+  - Barabama-091-❓未知丨yoyapai.com (34)
+  - ermaozi-015-🇺🇸9@exclavevpn
+  - ermaozi-022-@VPsave
+  - ermaozi-023-🧊1@oneclickvpnkrys
+  - ermaozi-028-💠95@oneclickvpnkeys
+  - ermaozi-029-@canfingV2rayNG
+  - 'ermaozi-030-@OutlineReleasedKey #1'
+  - ermaozi-033-🇷🇺242326 | ⚡️Telegram = t.me/S...
+  - ermaozi-034-💠44@oneclickvpnkeys
+  - 'ermaozi-047-@canfingV2rayNG #1'
+  - 'ermaozi-053-@OutlineReleasedKey #7'
+  - ermaozi-054-🧊94@oneclickvpnkrys
+  - 'ermaozi-055-@OutlineReleasedKey #8'
+  - 'ermaozi-056-@confiig_hub #1'
+  - 'ermaozi-057-Telegram@vpnjey #7'
+  - 'ermaozi-058-Telegram@vpnjey #8'
+  - 'ermaozi-059-Telegram@vpnjey #9'
+  - 'ermaozi-060-Telegram@vpnjey #10'
+  - 'ermaozi-061-Telegram@vpnjey #11'
+  - 'ermaozi-062-Telegram@vpnjey #12'
+  - 'ermaozi-063-Telegram@vpnjey #13'
+  - 'ermaozi-064-Telegram@vpnjey #14'
+  - 'ermaozi-065-Telegram@vpnjey #15'
+  - 'ermaozi-066-Telegram@vpnjey #16'
+  - 'ermaozi-067-Telegram@vpnjey #17'
+  - 'ermaozi-068-Telegram@vpnjey #18'
+  - ermaozi-069-🇦🇪[www.v2nodes.com] vless-AE-1...
+  - 'ermaozi-070-🇦🇪[www.v2nodes.com] vless-AE-1... #1'
+  - ermaozi-071-🇸🇬[www.v2nodes.com] vless-SG
+  - 'ermaozi-072-🇸🇬[www.v2nodes.com] vless-SG #1'
+  - ermaozi-073-🇭🇰[www.v2nodes.com] vless-HK
+  - ermaozi-074-🇸🇬[www.v2nodes.com] vless-SG-2...
+  - 'ermaozi-075-🇸🇬[www.v2nodes.com] vless-SG #3'
+  - 'ermaozi-076-🇸🇬[www.v2nodes.com] vless-SG #4'
+  - ermaozi-077-🇨🇾[www.v2nodes.com] vless-CY-1...
+  - ermaozi-078-🇩🇪[www.v2nodes.com] vless-DE-1...
+  - Anaer-020-巴西 002
+  - Anaer-021-巴西 003
+  - Anaer-022-巴西 004
+  - Anaer-023-美国 005
+  - Anaer-024-巴西 005
+  - Anaer-025-美国 006
+  - Anaer-026-美国 007
+  - Anaer-027-美国 008
+  - Anaer-028-法国 001
+  - Anaer-029-瑞士 001
+  - Anaer-030-美国 009
+  - Anaer-031-美国 010
+  - Anaer-032-美国 011
+  - Anaer-033-美国 012
+  - Anaer-034-美国 013
+  - Anaer-035-美国 014
+  - Anaer-036-美国 015
+  - Anaer-037-美国 016
+  - Anaer-038-美国 017
+  - Anaer-039-中国 001
+  - Anaer-040-美国 018
+  - Anaer-041-澳大利亚 001
+  - Anaer-042-美国 019
+  - Anaer-043-美国 020
+  - Anaer-044-美国 021
+  - Anaer-045-伊朗 001
+  - Anaer-046-巴西 006
+  - Anaer-047-俄罗斯 001
+  - Anaer-048-美国 022
+  - Anaer-049-美国 023
+  - Anaer-050-美国 024
+  - Anaer-051-美国 025
+  - Anaer-052-美国 026
+  - Anaer-053-美国 027
+  - Anaer-054-美国 028
+  - 0xRadikal-001-NL 🇳🇱 | @Raydikalx | 8B260B
+  - 0xRadikal-002-US 🇺🇸 | @Raydikalx | 97C52D
+  - 0xRadikal-003-US 🇺🇸 | @Raydikalx | 75666C
+  - 0xRadikal-004-NL 🇳🇱 | @Raydikalx | DE0645
+  - 0xRadikal-005-FR 🇫🇷 | @Raydikalx | E1FB44
+  - 0xRadikal-006-RU 🇷🇺 | @Raydikalx | D51411
+  - 0xRadikal-007-KR 🇰🇷 | @Raydikalx | A88C94
+  - 0xRadikal-008-KR 🇰🇷 | @Raydikalx | 0768C2
+  - 0xRadikal-009-KR 🇰🇷 | @Raydikalx | 164261
+  - 0xRadikal-010-KR 🇰🇷 | @Raydikalx | 8BCD40
+  - 0xRadikal-012-KR 🇰🇷 | @Raydikalx | F483B0
+  - 0xRadikal-013-KR 🇰🇷 | @Raydikalx | D65BE2
+  - 0xRadikal-014-KR 🇰🇷 | @Raydikalx | 95FDD5
+  - 0xRadikal-015-KR 🇰🇷 | @Raydikalx | 3B7259
+  - 0xRadikal-016-KR 🇰🇷 | @Raydikalx | A70CD7
+  - 0xRadikal-017-KR 🇰🇷 | @Raydikalx | 1592FD
+  - 0xRadikal-018-KR 🇰🇷 | @Raydikalx | 6453D5
+  - 0xRadikal-019-KR 🇰🇷 | @Raydikalx | 71E351
+  - 0xRadikal-020-KR 🇰🇷 | @Raydikalx | 03CB70
+  - 0xRadikal-021-KR 🇰🇷 | @Raydikalx | 289932
+  - 0xRadikal-022-KR 🇰🇷 | @Raydikalx | 706B1E
+  - 0xRadikal-023-RU 🇷🇺 | @Raydikalx | F6DA23
+  - 0xRadikal-024-US 🇺🇸 | @Raydikalx | 0C0CBF
+  - 0xRadikal-025-US 🇺🇸 | @Raydikalx | 641F3D
+  - 0xRadikal-028-KR 🇰🇷 | @Raydikalx | 19F6FB
+  - 0xRadikal-029-AE 🇦🇪 | @Raydikalx | 8B2708
+  - 0xRadikal-030-AE 🇦🇪 | @Raydikalx | 61E251
+  - 0xRadikal-031-AE 🇦🇪 | @Raydikalx | 250E28
+  - 0xRadikal-032-AE 🇦🇪 | @Raydikalx | 52C861
+  - 0xRadikal-033-AE 🇦🇪 | @Raydikalx | 5DFE8D
+  - V2RayAggregator-001-🇺🇸US-185.230.230.18-0131 | 248.655MB
+  - V2RayAggregator-002-🇺🇸US-45.86.51.18-0125 | 243.425MB
+  - V2RayAggregator-003-🇺🇸US-137.184.89.151-0126 | 168.976MB
+  - V2RayAggregator-004-🇺🇸US-193.151.160.9-0128 | 168.607MB
+  - V2RayAggregator-005-🇺🇸US-193.151.163.18-0130 | 166.306MB
+  - V2RayAggregator-006-🇺🇸US-193.151.160.18-0136 | 158.56MB
+  - V2RayAggregator-007-🇺🇸US-84.20.27.183-0127 | 136.981MB
+  - V2RayAggregator-008-RELAY-172.67.172.155-1197 | 123.795MB
+  - V2RayAggregator-009-AE-151.241.19.36-0140 | 114.376MB
+  - V2RayAggregator-010-🇳🇱NL-108.181.122.170-0520 | 110.87MB
+  - V2RayAggregator-011-🇬🇧GB-185.176.206.9-0135 | 106.191MB
+  - V2RayAggregator-012-🇬🇧GB-82.38.31.201-0519 | 104.325MB
+  - V2RayAggregator-013-🇬🇧GB-82.38.31.214-0150 | 103.857MB
+  - V2RayAggregator-014-🇬🇧GB-82.38.31.212-0159 | 103.578MB
+  - V2RayAggregator-015-AE-151.241.19.29-0138 | 102.116MB
+  - V2RayAggregator-016-🇬🇧GB-82.38.31.191-0142 | 101.002MB
+  - V2RayAggregator-017-🇳🇱NL-193.29.139.198-0146 | 100.563MB
+  - V2RayAggregator-018-🇬🇧GB-82.38.31.184-0195 | 100.302MB
+  - V2RayAggregator-019-🇬🇧GB-82.38.31.213-0161 | 100.302MB
+  - V2RayAggregator-020-🇳🇱NL-108.181.124.226-0193 | 100.085MB
+  - V2RayAggregator-021-🇬🇧GB-82.38.31.194-0141 | 99.526MB
+  - V2RayAggregator-022-🇬🇧GB-82.38.31.206-0139 | 98.719MB
+  - V2RayAggregator-023-🇬🇧GB-82.38.31.216-0186 | 98.635MB
+  - V2RayAggregator-024-🇳🇱NL-193.29.139.168-0147 | 98.342MB
+  - V2RayAggregator-025-🇬🇧GB-82.38.31.210-0179 | 97.926MB
   - BarabamaV2ray-003-🇨🇦CA加拿大丨yoyapai.com
   - BarabamaV2ray-044-🇭🇰HK香港丨yoyapai.com
   - BarabamaV2ray-074-🇹🇼TW台湾丨yoyapai.com (3)
-  - BarabamaV2ray-076-🇸🇬SG新加坡丨yoyapai.com
-  - BarabamaV2ray-099-❓未知丨yoyapai.com (38)
   - BarabamaV2ray-100-🇳🇱NL荷兰丨yoyapai.com (5)
   - BarabamaV2ray-101-🇳🇱NL荷兰丨yoyapai.com (6)
   - BarabamaV2ray-102-❓未知丨yoyapai.com (39)
@@ -4731,6 +4684,8 @@ proxy-groups:
   - BarabamaV2ray-112-🇨🇭CH瑞士丨yoyapai.com (2)
   - BarabamaV2ray-113-🇱🇹LT立陶宛丨yoyapai.com (3)
   - BarabamaV2ray-114-🇺🇸US美國丨yoyapai.com (6)
+  - BarabamaV2ray-115-🇺🇸US美國丨yoyapai.com (7)
+  - BarabamaV2ray-116-🇺🇸US美國丨yoyapai.com (8)
   - Xrayfree-001-èŠ‚ç‚¹æ—¥æœŸï¼š2026-12-13
   - Xrayfree-012-DEã€�é«˜é€ŸèŠ‚ç‚¹ï¼šhttps://vip.a3f.xyzã€‘11
   - Xrayfree-013-AUã€�é«˜é€ŸèŠ‚ç‚¹ï¼šhttps://vip.a3f.xyzã€‘12
@@ -4743,16 +4698,16 @@ proxy-groups:
   - Xrayfree-020-FIã€�é«˜é€ŸèŠ‚ç‚¹ï¼šhttps://vip.a3f.xyzã€‘19
   - Xrayfree-021-RUã€�é«˜é€ŸèŠ‚ç‚¹ï¼šhttps://vip.a3f.xyzã€‘20
   - Xrayfree-022-NLã€�é«˜é€ŸèŠ‚ç‚¹ï¼šhttps://vip.a3f.xyzã€‘21
-  - Zhuhai-001-DE - zhuhai.uk
-  - Zhuhai-002-SA - zhuhai.uk
-  - Zhuhai-003-IL - zhuhai.uk
-  - Zhuhai-004-FR - zhuhai.uk
-  - Zhuhai-005-KR - zhuhai.uk
-  - Zhuhai-006-DE - zhuhai.uk 02
-  - Zhuhai-007-HK - zhuhai.uk
-  - Zhuhai-008-US - zhuhai.uk
-  - Zhuhai-009-US - zhuhai.uk 02
-  - Zhuhai-010-JP - zhuhai.uk
+  - Zhuhai-001-NG - zhuhai.uk
+  - Zhuhai-002-US - zhuhai.uk
+  - Zhuhai-003-US - zhuhai.uk 02
+  - Zhuhai-004-US - zhuhai.uk 03
+  - Zhuhai-005-US - zhuhai.uk 04
+  - Zhuhai-006-US - zhuhai.uk 05
+  - Zhuhai-007-US - zhuhai.uk 06
+  - Zhuhai-008-US - zhuhai.uk 07
+  - Zhuhai-009-US - zhuhai.uk 08
+  - Zhuhai-010-US - zhuhai.uk 09
   - Passcro-001-BE_speednode_0001
   - Passcro-002-BR_speednode_0002
   - Passcro-003-DE_speednode_0003
@@ -4778,9 +4733,9 @@ proxy-groups:
   - Ripaojiedian-007-🇯🇵 日本4|@ripaojiedian
   - Marshall-001-nl|e1f5|puddincat07@Telegram
   - Marshall-002-nl|b8af|puddincat07@Telegram
+  - Marshall-003-nl|f92b|puddincat07@Telegram
+  - Marshall-004-nl|2d27|puddincat07@Telegram
   - Marshall-005-nl|8e6f|puddincat07@Telegram
-  - Marshall-006-nl|bc46|puddincat07@Telegram
-  - Marshall-007-nl|6a01|puddincat07@Telegram
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -4802,30 +4757,30 @@ proxy-groups:
   - 'NoMoreWalls-012-https://a*******9.com #1'
   - 'NoMoreWalls-013-https://a*******9.com #2'
   - NoMoreWalls-014-🇳🇱 11@shadowsockskeys
-  - NoMoreWalls-015-🇺🇸9@exclavevpn
-  - NoMoreWalls-016-🇯🇵 11@exclavevpn
-  - NoMoreWalls-017-🇯🇵 10@exclavevpn
-  - NoMoreWalls-018-🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - NoMoreWalls-019-برای اتصال دائمی جوین شو🦠 Tele...
-  - NoMoreWalls-020-@OutlineReleasedKey
-  - NoMoreWalls-021-@B2Hub
-  - NoMoreWalls-022-@VPsave
-  - NoMoreWalls-023-🧊1@oneclickvpnkrys
-  - NoMoreWalls-024-🚹97@v2ray_configs_pools
-  - NoMoreWalls-025-Telegram:@v2rayng3
-  - NoMoreWalls-026-@EXPRESSVPN_420
-  - NoMoreWalls-027-@appsooner کانال تلگرام 🕊️
-  - NoMoreWalls-028-💠95@oneclickvpnkeys
-  - NoMoreWalls-029-@canfingV2rayNG
-  - 'NoMoreWalls-030-@OutlineReleasedKey #1'
-  - 'NoMoreWalls-031-@OutlineReleasedKey #2'
-  - NoMoreWalls-032-🚹100@v2ray_configs_pools
-  - NoMoreWalls-033-🇷🇺242326 | ⚡️Telegram = t.me/S...
-  - NoMoreWalls-034-💠44@oneclickvpnkeys
-  - 'NoMoreWalls-035-@OutlineReleasedKey #3'
-  - NoMoreWalls-036-🩵+@Azarakhsh_Proxy+🩷
-  - 'NoMoreWalls-037-@OutlineReleasedKey #4'
-  - 'NoMoreWalls-038-Channel : @Daily_Configs'
+  - 'NoMoreWalls-015-🇩🇪 德国 | DEU #1'
+  - NoMoreWalls-016-🇷🇺12@exclavevpn
+  - NoMoreWalls-017-🇯🇵 11@exclavevpn
+  - NoMoreWalls-018-🇯🇵 10@exclavevpn
+  - NoMoreWalls-019-🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - NoMoreWalls-020-برای اتصال دائمی جوین شو🦠 Tele...
+  - NoMoreWalls-021-@OutlineReleasedKey
+  - NoMoreWalls-022-🇷🇺RU-🚀@VPNine1
+  - NoMoreWalls-023-@B2Hub
+  - NoMoreWalls-024-👁68@oneclickvpnkeys
+  - NoMoreWalls-025-🚹97@v2ray_configs_pools
+  - NoMoreWalls-026-Telegram:@v2rayng3
+  - NoMoreWalls-027-@EXPRESSVPN_420
+  - NoMoreWalls-028-@appsooner کانال تلگرام 🕊️
+  - NoMoreWalls-029-🇸🇬SG-🚀@VPNine1
+  - 'NoMoreWalls-030-@OutlineReleasedKey #2'
+  - NoMoreWalls-031-🇦🇪242828 | ⚡️Telegram = t.me/S...
+  - 'NoMoreWalls-032-@OutlineReleasedKey #3'
+  - NoMoreWalls-033-🚹100@v2ray_configs_pools
+  - 'NoMoreWalls-034-@OutlineReleasedKey #4'
+  - NoMoreWalls-035-🩵+@Azarakhsh_Proxy+🩷
+  - 'NoMoreWalls-036-@OutlineReleasedKey #5'
+  - 'NoMoreWalls-037-Channel : @Daily_Configs'
+  - NoMoreWalls-038-🇯🇵242841 | ⚡️Telegram = t.me/S...
   - NoMoreWalls-039-@prrofile_purple | ViP ⚡
   - NoMoreWalls-040-Telegram@vpnjey
   - 'NoMoreWalls-041-Telegram@vpnjey #1'
@@ -4834,11 +4789,11 @@ proxy-groups:
   - 'NoMoreWalls-044-Telegram@vpnjey #4'
   - 'NoMoreWalls-045-Telegram@vpnjey #5'
   - 'NoMoreWalls-046-Telegram@vpnjey #6'
-  - 'NoMoreWalls-047-@canfingV2rayNG #1'
-  - NoMoreWalls-048-@KAFING_2
-  - 'NoMoreWalls-049-@KAFING_2 #2'
-  - NoMoreWalls-050-💠41@oneclickvpnkeys
-  - 'NoMoreWalls-051-@VPsave #1'
+  - NoMoreWalls-047-@KAFING_2
+  - 'NoMoreWalls-048-@KAFING_2 #2'
+  - 'NoMoreWalls-049-@OutlineReleasedKey #6'
+  - NoMoreWalls-050-@VPsave
+  - NoMoreWalls-051-🇩🇪DE-🚀@VPNine1
   - MetaFetch-001-⚠️ 本组仅作展示·请勿选择
   - MetaFetch-006-🇯🇵 02
   - MetaFetch-007-🇯🇵 03
@@ -4848,137 +4803,137 @@ proxy-groups:
   - MetaFetch-011-🇯🇵 07
   - MetaFetch-012-🇯🇵 08
   - MetaFetch-013-🇹🇼 09
-  - MetaFetch-014-🇯🇵 12
-  - MetaFetch-015-13
-  - MetaFetch-016-14
-  - MetaFetch-017-15
-  - MetaFetch-018-16
-  - MetaFetch-019-17
-  - MetaFetch-020-18
-  - MetaFetch-021-19
-  - MetaFetch-022-20
-  - MetaFetch-023-21
-  - MetaFetch-024-22
-  - MetaFetch-025-🇩🇪 23
-  - MetaFetch-026-🇺🇸 34
-  - MetaFetch-027-🇺🇸 35
-  - MetaFetch-028-🇬🇧 36
-  - MetaFetch-029-🇨🇦 37
-  - MetaFetch-030-🇨🇦 38
-  - MetaFetch-031-🇨🇦 39
-  - MetaFetch-032-🇨🇦 40
-  - MetaFetch-033-🇨🇦 41
-  - MetaFetch-034-42
-  - MetaFetch-035-43
-  - MetaFetch-036-44
-  - MetaFetch-037-🇺🇸 45
-  - MetaFetch-038-🇬🇧 46
-  - MetaFetch-039-🇩🇪 47
-  - MetaFetch-040-🇩🇪 48
-  - MetaFetch-041-🇮🇳 49
-  - MetaFetch-042-🇭🇰 50
-  - MetaFetch-043-🇩🇪 51
-  - MetaFetch-044-🇩🇪 52
-  - Au1rxx-001-hysteria2-2149502289
-  - Au1rxx-002-hysteria2-2149592580
-  - Au1rxx-003-vless-2149593278
-  - Au1rxx-004-vless-2150766547
-  - Au1rxx-005-vless-2149395285
-  - Au1rxx-006-vless-2149466474
-  - Au1rxx-007-vless-2149395281
-  - Au1rxx-008-vless-2149442581
-  - Au1rxx-009-vless-2149465326
-  - Au1rxx-010-vless-2149358498
-  - Au1rxx-011-vless-2149358474
-  - Au1rxx-012-shadowsocks-2149358460
-  - Au1rxx-013-trojan-2149463363
-  - Au1rxx-014-trojan-2150855425
-  - Au1rxx-015-vless-2150513212
-  - Au1rxx-016-vless-2149593283
-  - Au1rxx-018-vless-2149451207
-  - Au1rxx-019-vless-2150462614
-  - Au1rxx-021-vless-2149356368
-  - Au1rxx-022-shadowsocks-2149358502
-  - Au1rxx-024-vless-2150323701
-  - Au1rxx-025-vless-2150462634
-  - Au1rxx-026-vless-2149592588
-  - Au1rxx-029-vless-2150139855
-  - Au1rxx-030-vmess-2149595569
-  - Au1rxx-031-hysteria2-2152761534
-  - Au1rxx-032-trojan-2152772654
-  - Au1rxx-034-vless-2151128965
-  - Au1rxx-035-vless-2150166777
-  - Au1rxx-036-vless-2150513205
-  - Au1rxx-037-vless-2150431055
-  - Au1rxx-038-vless-2150323702
-  - Au1rxx-039-hysteria2-2152788660
-  - Au1rxx-040-shadowsocks-2149358482
-  - Au1rxx-041-trojan-2152878351
+  - MetaFetch-014-🇯🇵 15
+  - MetaFetch-015-16
+  - MetaFetch-016-17
+  - MetaFetch-017-18
+  - MetaFetch-018-19
+  - MetaFetch-019-20
+  - MetaFetch-020-21
+  - MetaFetch-021-22
+  - MetaFetch-022-23
+  - MetaFetch-023-24
+  - MetaFetch-024-25
+  - MetaFetch-025-🇩🇪 26
+  - MetaFetch-026-🇺🇸 38
+  - MetaFetch-027-🇺🇸 39
+  - MetaFetch-028-🇬🇧 40
+  - MetaFetch-029-🇨🇦 41
+  - MetaFetch-030-🇨🇦 42
+  - MetaFetch-031-🇨🇦 43
+  - MetaFetch-032-🇨🇦 44
+  - MetaFetch-033-45
+  - MetaFetch-034-46
+  - MetaFetch-035-47
+  - MetaFetch-036-🇺🇸 48
+  - MetaFetch-037-🇬🇧 49
+  - MetaFetch-038-🇩🇪 50
+  - MetaFetch-039-🇩🇪 51
+  - MetaFetch-040-🇮🇳 52
+  - MetaFetch-041-🇭🇰 53
+  - MetaFetch-042-🇩🇪 54
+  - MetaFetch-043-🇩🇪 55
+  - MetaFetch-044-🇨🇦 56
+  - Au1rxx-001-shadowsocks-2149358502
+  - Au1rxx-002-shadowsocks-2149358452
+  - Au1rxx-003-trojan-2152772654
+  - Au1rxx-004-trojan-2152878351
+  - Au1rxx-005-trojan-2150855425
+  - Au1rxx-006-trojan-2155272478
+  - Au1rxx-007-trojan-2152929222
+  - Au1rxx-008-vless-2153452186
+  - Au1rxx-009-vless-2150462614
+  - Au1rxx-011-vless-2150166777
+  - Au1rxx-012-vless-2149451207
+  - Au1rxx-013-trojan-2152772646
+  - Au1rxx-014-trojan-2155272486
+  - Au1rxx-015-trojan-2152772656
+  - Au1rxx-016-vless-2149442594
+  - Au1rxx-018-vless-2150056223
+  - Au1rxx-019-vless-2152798466
+  - Au1rxx-020-vless-2154901094
+  - Au1rxx-022-vless-2150522614
+  - Au1rxx-023-vless-2149358498
+  - Au1rxx-024-vless-2150223031
+  - Au1rxx-025-vless-2150223043
+  - Au1rxx-026-vmess-2150871484
+  - Au1rxx-027-trojan-2149748081
+  - Au1rxx-028-trojan-2152878350
+  - Au1rxx-029-trojan-2152929224
+  - Au1rxx-030-trojan-2152772652
+  - Au1rxx-031-vless-2155851385
+  - Au1rxx-033-vless-2150726172
+  - Au1rxx-034-vless-2150323701
+  - Au1rxx-035-vless-2149712827
+  - Au1rxx-036-vmess-2153450738
+  - Au1rxx-037-hysteria2-2154233216
+  - Au1rxx-038-hysteria2-2149753977
+  - Au1rxx-039-trojan-2155404670
+  - Au1rxx-040-trojan-2152878344
+  - Au1rxx-041-trojan-2152929221
   - Au1rxx-042-trojan-2152930221
-  - Au1rxx-043-trojan-2150856150
-  - Au1rxx-044-trojan-2149748081
-  - Au1rxx-046-vless-2150485907
-  - Au1rxx-047-vless-2151316934
-  - Au1rxx-048-vless-2150168711
-  - Au1rxx-049-vless-2149712821
-  - Au1rxx-050-vless-2149358472
-  - Au1rxx-051-hysteria2-2076600409
-  - Au1rxx-052-hysteria2-1853341683
-  - Au1rxx-053-hysteria2-1828371224
-  - Au1rxx-054-hysteria2-1923902591
-  - Au1rxx-055-hysteria2-1882963126
-  - Au1rxx-056-hysteria2-1832765391
-  - Au1rxx-057-hysteria2-2074642000
-  - Au1rxx-058-shadowsocks-2152511838
-  - Au1rxx-059-shadowsocks-1959021485
-  - Au1rxx-060-shadowsocks-1959070401
-  - Au1rxx-061-shadowsocks-2049963432
-  - Au1rxx-062-trojan-2150856149
-  - Au1rxx-063-vless-2076631912
-  - Au1rxx-064-vless-2021093404
-  - Au1rxx-065-vless-2046935360
-  - Au1rxx-066-vless-2074696660
-  - Au1rxx-067-vless-2041509429
+  - Au1rxx-043-vless-2155851387
+  - Au1rxx-045-vless-2154895438
+  - Au1rxx-046-vless-2155457302
+  - Au1rxx-047-vless-2149356368
+  - Au1rxx-048-vless-2153980037
+  - Au1rxx-049-vless-2150431055
+  - Au1rxx-050-vless-2153651708
+  - Au1rxx-051-vless-2154593398
+  - Au1rxx-052-hysteria2-2157327418
+  - Au1rxx-053-hysteria2-2155586845
+  - Au1rxx-054-hysteria2-2157511691
+  - Au1rxx-055-shadowsocks-2157496598
+  - Au1rxx-057-trojan-2155585579
+  - Au1rxx-058-vless-2157445204
+  - Au1rxx-059-vless-2155869745
+  - Au1rxx-060-vless-2157511686
+  - Au1rxx-061-vless-2155851388
+  - Au1rxx-062-vless-2152876295
+  - Au1rxx-063-vless-2156236093
+  - Au1rxx-064-vless-2156234571
+  - Au1rxx-065-vless-2149712821
+  - Au1rxx-066-vless-2151136934
   - free18-001-每天更新，请加电报群防止失联
   - free18-002-电报群：t.me/vvkj11
-  - free18-003-日期：12-12
+  - free18-003-日期：12-13
   - free18-004-免费VPN：tt.vg/FJOE2Mm
-  - free18-005-🇭🇰_香港 (3)
-  - free18-006-🇩🇴_多米尼加共和国
-  - free18-007-🇯🇵_日本
-  - free18-008-🇮🇳_印度
-  - free18-009-🇮🇳_印度 (2)
-  - free18-010-🇺🇸_美国 (7)
-  - free18-012-🇨🇭_瑞士
-  - free18-013-🇮🇳_印度 (3)
-  - free18-014-🇺🇦_乌克兰
-  - free18-015-🇷🇺_俄罗斯 (18)
-  - free18-016-🇷🇺_俄罗斯 (19)
-  - free18-017-🇷🇺_俄罗斯 (23)
-  - free18-018-🇷🇺_俄罗斯 (28)
-  - free18-019-🇷🇺_俄罗斯 (30)
-  - free18-020-🇷🇺_俄罗斯 (32)
-  - free18-021-🇷🇺_俄罗斯 (33)
-  - free18-022-🇺🇸_美国 (16)
-  - free18-023-🇺🇸_美国 (17)
-  - free18-024-🇦🇲_亚美尼亚
-  - free18-025-🇺🇸_美国 (18)
-  - free18-026-🇺🇸_美国 (21)
-  - free18-027-🇺🇸_美国 (24)
-  - free18-028-🇸🇪_瑞典 (5)
-  - free18-029-🇷🇺_俄罗斯 (78)
-  - free18-030-🇩🇪_德国 (21)
-  - free18-031-🇺🇸_美国 (30)
-  - free18-032-🇺🇸_美国 (31)
-  - free18-033-🇺🇸_美国 (33)
-  - free18-034-🇷🇺_俄罗斯 (113)
-  - free18-035-🇷🇺_俄罗斯 (115)
-  - free18-036-🇩🇪_德国
-  - free18-037-🇧🇷_巴西
-  - free18-038-🇸🇨_塞舌尔
-  - free18-039-🇩🇪_德国 (4)
-  - free18-040-🇺🇸_美国 (3)
-  - free18-041-🇫🇷_法国
+  - free18-005-塞舌尔
+  - free18-006-塞舌尔 (2)
+  - free18-007-日本
+  - free18-008-韩国
+  - free18-009-荷兰 (3)
+  - free18-010-美国 (86)
+  - free18-011-荷兰 (5)
+  - free18-012-塞舌尔 (3)
+  - free18-013-塞舌尔 (4)
+  - free18-014-塞舌尔 (5)
+  - free18-015-俄罗斯 (3)
+  - free18-016-俄罗斯 (4)
+  - free18-017-塞舌尔 (7)
+  - free18-018-俄罗斯 (6)
+  - free18-020-俄罗斯 (8)
+  - free18-021-俄罗斯 (10)
+  - free18-023-俄罗斯 (12)
+  - free18-024-俄罗斯 (13)
+  - free18-025-俄罗斯 (14)
+  - free18-026-俄罗斯 (15)
+  - free18-027-德国 (3)
+  - free18-028-俄罗斯 (16)
+  - free18-029-荷兰 (6)
+  - free18-030-荷兰 (7)
+  - free18-031-荷兰 (8)
+  - free18-032-荷兰 (9)
+  - free18-033-荷兰 (10)
+  - free18-034-荷兰 (12)
+  - free18-035-荷兰 (13)
+  - free18-037-爱沙尼亚
+  - free18-038-爱沙尼亚 (2)
+  - free18-039-德国 (4)
+  - free18-040-德国 (7)
+  - free18-041-德国 (8)
+  - free18-044-塞舌尔 (10)
+  - free18-045-美国 (91)
   - Barabama-001-🇹🇼TW台湾丨yoyapai.com
   - Barabama-002-🇹🇼TW台湾丨yoyapai.com (2)
   - Barabama-003-❓未知丨yoyapai.com
@@ -4993,7 +4948,6 @@ proxy-groups:
   - Barabama-022-🇮🇹IT意大利丨yoyapai.com (7)
   - Barabama-030-🇮🇹IT意大利丨yoyapai.com (11)
   - Barabama-069-🇭🇰HK香港丨yoyapai.com (2)
-  - Barabama-070-🇪🇸ES西班牙丨yoyapai.com
   - Barabama-071-🇭🇺HU匈牙利丨yoyapai.com
   - Barabama-072-🇱🇹LT立陶宛丨yoyapai.com
   - Barabama-073-FR法國丨yoyapai.com
@@ -5014,136 +4968,135 @@ proxy-groups:
   - Barabama-088-🇳🇱NL荷兰丨yoyapai.com (4)
   - Barabama-089-🇪🇪EE爱沙尼亚丨yoyapai.com
   - Barabama-090-🇫🇮FI芬兰丨yoyapai.com
-  - ermaozi-015-@V2ray_Alpha🫑 5
-  - ermaozi-017-@OutlineReleasedKey
-  - ermaozi-019-236
-  - ermaozi-021-🪔2@oneclickvpnkeys
-  - ermaozi-022-🪔3@oneclickvpnkeys
-  - ermaozi-023-🪔5@oneclickvpnkeys
-  - ermaozi-024-🪔7@oneclickvpnkeys
-  - ermaozi-029-🇸🇬SG-🚀@VPNine1
-  - ermaozi-030-🇰🇷KR-🚀@VPNine1
-  - 'ermaozi-032-@OutlineReleasedKey #3'
-  - 'ermaozi-033-@OutlineReleasedKey #4'
-  - ermaozi-035-📟100@oneclickvpnkeys
-  - ermaozi-041-Telegram@vpnjey
-  - ermaozi-051-@ICV2RAY
-  - ermaozi-054-🪔12@oneclickvpnkeys
-  - 'ermaozi-055-@OutlineReleasedKey #7'
-  - ermaozi-056-@vpnbaz
-  - ermaozi-057-📟45@oneclickvpnkeys
-  - ermaozi-058-🪔62@oneclickvpnkeys
-  - ermaozi-059-🪔61@oneclickvpnkeys
-  - 'ermaozi-060-@OutlineReleasedKey #9'
-  - 'ermaozi-061-@confiig_hub #1'
-  - ermaozi-062-برای اتصال دائمی جوین شو🫟 Tele...
-  - 'ermaozi-063-Telegram@vpnjey #8'
-  - 'ermaozi-064-Telegram@vpnjey #9'
-  - 'ermaozi-065-Telegram@vpnjey #10'
-  - 'ermaozi-066-Telegram@vpnjey #11'
-  - 'ermaozi-067-Telegram@vpnjey #12'
-  - 'ermaozi-068-Telegram@vpnjey #13'
-  - 'ermaozi-069-Telegram@vpnjey #14'
-  - 'ermaozi-070-Telegram@vpnjey #15'
-  - 'ermaozi-071-Telegram@vpnjey #16'
-  - 'ermaozi-072-Telegram@vpnjey #17'
-  - ermaozi-073-🏳[www.v2nodes.com] vless-
-  - ermaozi-074-🇦🇪[www.v2nodes.com] vless-AE-1...
-  - Anaer-001-美国 001
-  - Anaer-002-土耳其 001
-  - Anaer-003-美国 002
-  - Anaer-004-美国 003
-  - Anaer-005-美国 004
-  - Anaer-006-美国 005
-  - Anaer-007-美国 006
-  - Anaer-008-其他 001
-  - Anaer-009-美国 007
-  - Anaer-010-法国 001
-  - Anaer-011-美国 008
-  - Anaer-012-美国 009
-  - Anaer-013-美国 010
-  - Anaer-014-美国 011
-  - Anaer-015-其他 002
-  - Anaer-016-加拿大 001
-  - Anaer-017-美国 012
-  - Anaer-018-美国 013
-  - Anaer-019-美国 014
-  - Anaer-020-美国 015
-  - Anaer-021-美国 016
-  - Anaer-022-罗马尼亚 001
-  - Anaer-023-美国 017
-  - Anaer-024-美国 018
-  - Anaer-025-美国 019
-  - Anaer-026-美国 020
-  - Anaer-027-中国 001
-  - Anaer-028-中国 002
-  - Anaer-029-美国 021
-  - Anaer-030-美国 022
-  - Anaer-031-其他 003
-  - Anaer-032-美国 023
-  - Anaer-033-乌克兰 001
-  - Anaer-034-美国 024
-  - Anaer-035-其他 004
-  - 0xRadikal-001-NL 🇳🇱 | @Raydikalx | 06A9B0
-  - 0xRadikal-002-NL 🇳🇱 | @Raydikalx | DE0645
-  - 0xRadikal-003-FR 🇫🇷 | @Raydikalx | E1FB44
-  - 0xRadikal-004-US 🇺🇸 | @Raydikalx | 137441
-  - 0xRadikal-005-KR 🇰🇷 | @Raydikalx | A88C94
-  - 0xRadikal-006-KR 🇰🇷 | @Raydikalx | 0768C2
-  - 0xRadikal-007-KR 🇰🇷 | @Raydikalx | 164261
-  - 0xRadikal-008-KR 🇰🇷 | @Raydikalx | 8BCD40
-  - 0xRadikal-010-KR 🇰🇷 | @Raydikalx | F483B0
-  - 0xRadikal-011-KR 🇰🇷 | @Raydikalx | D65BE2
-  - 0xRadikal-012-KR 🇰🇷 | @Raydikalx | 3B7259
-  - 0xRadikal-013-KR 🇰🇷 | @Raydikalx | 1592FD
-  - 0xRadikal-014-KR 🇰🇷 | @Raydikalx | D47DA7
-  - 0xRadikal-015-KR 🇰🇷 | @Raydikalx | 6453D5
-  - 0xRadikal-016-KR 🇰🇷 | @Raydikalx | 71E351
-  - 0xRadikal-017-KR 🇰🇷 | @Raydikalx | 03CB70
-  - 0xRadikal-018-KR 🇰🇷 | @Raydikalx | C35D55
-  - 0xRadikal-019-KR 🇰🇷 | @Raydikalx | 74FAD1
-  - 0xRadikal-020-RU 🇷🇺 | @Raydikalx | CA3FA1
-  - 0xRadikal-021-US 🇺🇸 | @Raydikalx | 0C0CBF
-  - 0xRadikal-022-US 🇺🇸 | @Raydikalx | 641F3D
-  - 0xRadikal-023-AE 🇦🇪 | @Raydikalx | E6CE35
-  - 0xRadikal-024-AE 🇦🇪 | @Raydikalx | 52C861
-  - 0xRadikal-025-AE 🇦🇪 | @Raydikalx | 0EA658
-  - 0xRadikal-026-AE 🇦🇪 | @Raydikalx | A5863A
-  - 0xRadikal-027-AE 🇦🇪 | @Raydikalx | 0E631E
-  - 0xRadikal-028-AE 🇦🇪 | @Raydikalx | 973029
-  - 0xRadikal-029-JP 🇯🇵 | @Raydikalx | C0D9CF
-  - 0xRadikal-030-US 🇺🇸 | @Raydikalx | C9EBFC
-  - 0xRadikal-031-HK 🇭🇰 | @Raydikalx | E6A2D1
-  - V2RayAggregator-001-🇺🇸US-185.230.230.18-0112 | 182.713MB
-  - V2RayAggregator-002-🇺🇸US-45.86.51.18-0115 | 148.873MB
-  - V2RayAggregator-003-🇺🇸US-193.151.163.18-0117 | 127.476MB
-  - V2RayAggregator-004-🇺🇸US-193.151.160.9-0114 | 123.268MB
-  - V2RayAggregator-005-🇺🇸US-137.184.89.151-0116 | 122.42MB
-  - V2RayAggregator-006-🇺🇸US-84.20.27.183-0118 | 112.323MB
-  - V2RayAggregator-007-🇺🇸US-193.151.160.18-0119 | 111.888MB
-  - V2RayAggregator-008-🇬🇧GB-185.176.206.9-0170 | 89.071MB
-  - V2RayAggregator-009-AE-151.241.19.36-0127 | 88.56MB
-  - V2RayAggregator-010-🇨🇦CA-137.184.174.93-0182 | 88.089MB
-  - V2RayAggregator-011-AE-151.241.19.29-0124 | 85.613MB
-  - V2RayAggregator-012-🇬🇧GB-82.38.31.190-0153 | 85.423MB
-  - V2RayAggregator-013-🇳🇱NL-108.181.124.226-0123 | 82.237MB
-  - V2RayAggregator-014-🇬🇧GB-82.38.31.192-0143 | 80.02MB
-  - V2RayAggregator-015-🇬🇧GB-82.38.31.210-0128 | 79.171MB
-  - V2RayAggregator-016-🇬🇧GB-82.38.31.217-0209 | 78.982MB
-  - V2RayAggregator-017-🇺🇸US-172.111.36.123-0159 | 78.155MB
-  - V2RayAggregator-018-IT-202.50.253.27-0142 | 77.971MB
-  - V2RayAggregator-019-🇬🇧GB-82.38.31.187-0156 | 77.84MB
-  - V2RayAggregator-020-🇬🇧GB-82.38.31.216-0165 | 77.736MB
-  - V2RayAggregator-021-🇳🇱NL-193.29.139.147-0177 | 77.501MB
-  - V2RayAggregator-022-🇬🇧GB-82.38.31.189-0261 | 77.243MB
-  - V2RayAggregator-023-🇬🇧GB-82.38.31.206-0173 | 76.351MB
-  - V2RayAggregator-024-🇺🇸US-38.121.43.18-0121 | 75.529MB
-  - V2RayAggregator-025-IT-202.50.253.99-0149 | 75.234MB
+  - Barabama-091-❓未知丨yoyapai.com (34)
+  - ermaozi-015-🇺🇸9@exclavevpn
+  - ermaozi-022-@VPsave
+  - ermaozi-023-🧊1@oneclickvpnkrys
+  - ermaozi-028-💠95@oneclickvpnkeys
+  - ermaozi-029-@canfingV2rayNG
+  - 'ermaozi-030-@OutlineReleasedKey #1'
+  - ermaozi-033-🇷🇺242326 | ⚡️Telegram = t.me/S...
+  - ermaozi-034-💠44@oneclickvpnkeys
+  - 'ermaozi-047-@canfingV2rayNG #1'
+  - 'ermaozi-053-@OutlineReleasedKey #7'
+  - ermaozi-054-🧊94@oneclickvpnkrys
+  - 'ermaozi-055-@OutlineReleasedKey #8'
+  - 'ermaozi-056-@confiig_hub #1'
+  - 'ermaozi-057-Telegram@vpnjey #7'
+  - 'ermaozi-058-Telegram@vpnjey #8'
+  - 'ermaozi-059-Telegram@vpnjey #9'
+  - 'ermaozi-060-Telegram@vpnjey #10'
+  - 'ermaozi-061-Telegram@vpnjey #11'
+  - 'ermaozi-062-Telegram@vpnjey #12'
+  - 'ermaozi-063-Telegram@vpnjey #13'
+  - 'ermaozi-064-Telegram@vpnjey #14'
+  - 'ermaozi-065-Telegram@vpnjey #15'
+  - 'ermaozi-066-Telegram@vpnjey #16'
+  - 'ermaozi-067-Telegram@vpnjey #17'
+  - 'ermaozi-068-Telegram@vpnjey #18'
+  - ermaozi-069-🇦🇪[www.v2nodes.com] vless-AE-1...
+  - 'ermaozi-070-🇦🇪[www.v2nodes.com] vless-AE-1... #1'
+  - ermaozi-071-🇸🇬[www.v2nodes.com] vless-SG
+  - 'ermaozi-072-🇸🇬[www.v2nodes.com] vless-SG #1'
+  - ermaozi-073-🇭🇰[www.v2nodes.com] vless-HK
+  - ermaozi-074-🇸🇬[www.v2nodes.com] vless-SG-2...
+  - 'ermaozi-075-🇸🇬[www.v2nodes.com] vless-SG #3'
+  - 'ermaozi-076-🇸🇬[www.v2nodes.com] vless-SG #4'
+  - ermaozi-077-🇨🇾[www.v2nodes.com] vless-CY-1...
+  - ermaozi-078-🇩🇪[www.v2nodes.com] vless-DE-1...
+  - Anaer-020-巴西 002
+  - Anaer-021-巴西 003
+  - Anaer-022-巴西 004
+  - Anaer-023-美国 005
+  - Anaer-024-巴西 005
+  - Anaer-025-美国 006
+  - Anaer-026-美国 007
+  - Anaer-027-美国 008
+  - Anaer-028-法国 001
+  - Anaer-029-瑞士 001
+  - Anaer-030-美国 009
+  - Anaer-031-美国 010
+  - Anaer-032-美国 011
+  - Anaer-033-美国 012
+  - Anaer-034-美国 013
+  - Anaer-035-美国 014
+  - Anaer-036-美国 015
+  - Anaer-037-美国 016
+  - Anaer-038-美国 017
+  - Anaer-039-中国 001
+  - Anaer-040-美国 018
+  - Anaer-041-澳大利亚 001
+  - Anaer-042-美国 019
+  - Anaer-043-美国 020
+  - Anaer-044-美国 021
+  - Anaer-045-伊朗 001
+  - Anaer-046-巴西 006
+  - Anaer-047-俄罗斯 001
+  - Anaer-048-美国 022
+  - Anaer-049-美国 023
+  - Anaer-050-美国 024
+  - Anaer-051-美国 025
+  - Anaer-052-美国 026
+  - Anaer-053-美国 027
+  - Anaer-054-美国 028
+  - 0xRadikal-001-NL 🇳🇱 | @Raydikalx | 8B260B
+  - 0xRadikal-002-US 🇺🇸 | @Raydikalx | 97C52D
+  - 0xRadikal-003-US 🇺🇸 | @Raydikalx | 75666C
+  - 0xRadikal-004-NL 🇳🇱 | @Raydikalx | DE0645
+  - 0xRadikal-005-FR 🇫🇷 | @Raydikalx | E1FB44
+  - 0xRadikal-006-RU 🇷🇺 | @Raydikalx | D51411
+  - 0xRadikal-007-KR 🇰🇷 | @Raydikalx | A88C94
+  - 0xRadikal-008-KR 🇰🇷 | @Raydikalx | 0768C2
+  - 0xRadikal-009-KR 🇰🇷 | @Raydikalx | 164261
+  - 0xRadikal-010-KR 🇰🇷 | @Raydikalx | 8BCD40
+  - 0xRadikal-012-KR 🇰🇷 | @Raydikalx | F483B0
+  - 0xRadikal-013-KR 🇰🇷 | @Raydikalx | D65BE2
+  - 0xRadikal-014-KR 🇰🇷 | @Raydikalx | 95FDD5
+  - 0xRadikal-015-KR 🇰🇷 | @Raydikalx | 3B7259
+  - 0xRadikal-016-KR 🇰🇷 | @Raydikalx | A70CD7
+  - 0xRadikal-017-KR 🇰🇷 | @Raydikalx | 1592FD
+  - 0xRadikal-018-KR 🇰🇷 | @Raydikalx | 6453D5
+  - 0xRadikal-019-KR 🇰🇷 | @Raydikalx | 71E351
+  - 0xRadikal-020-KR 🇰🇷 | @Raydikalx | 03CB70
+  - 0xRadikal-021-KR 🇰🇷 | @Raydikalx | 289932
+  - 0xRadikal-022-KR 🇰🇷 | @Raydikalx | 706B1E
+  - 0xRadikal-023-RU 🇷🇺 | @Raydikalx | F6DA23
+  - 0xRadikal-024-US 🇺🇸 | @Raydikalx | 0C0CBF
+  - 0xRadikal-025-US 🇺🇸 | @Raydikalx | 641F3D
+  - 0xRadikal-028-KR 🇰🇷 | @Raydikalx | 19F6FB
+  - 0xRadikal-029-AE 🇦🇪 | @Raydikalx | 8B2708
+  - 0xRadikal-030-AE 🇦🇪 | @Raydikalx | 61E251
+  - 0xRadikal-031-AE 🇦🇪 | @Raydikalx | 250E28
+  - 0xRadikal-032-AE 🇦🇪 | @Raydikalx | 52C861
+  - 0xRadikal-033-AE 🇦🇪 | @Raydikalx | 5DFE8D
+  - V2RayAggregator-001-🇺🇸US-185.230.230.18-0131 | 248.655MB
+  - V2RayAggregator-002-🇺🇸US-45.86.51.18-0125 | 243.425MB
+  - V2RayAggregator-003-🇺🇸US-137.184.89.151-0126 | 168.976MB
+  - V2RayAggregator-004-🇺🇸US-193.151.160.9-0128 | 168.607MB
+  - V2RayAggregator-005-🇺🇸US-193.151.163.18-0130 | 166.306MB
+  - V2RayAggregator-006-🇺🇸US-193.151.160.18-0136 | 158.56MB
+  - V2RayAggregator-007-🇺🇸US-84.20.27.183-0127 | 136.981MB
+  - V2RayAggregator-008-RELAY-172.67.172.155-1197 | 123.795MB
+  - V2RayAggregator-009-AE-151.241.19.36-0140 | 114.376MB
+  - V2RayAggregator-010-🇳🇱NL-108.181.122.170-0520 | 110.87MB
+  - V2RayAggregator-011-🇬🇧GB-185.176.206.9-0135 | 106.191MB
+  - V2RayAggregator-012-🇬🇧GB-82.38.31.201-0519 | 104.325MB
+  - V2RayAggregator-013-🇬🇧GB-82.38.31.214-0150 | 103.857MB
+  - V2RayAggregator-014-🇬🇧GB-82.38.31.212-0159 | 103.578MB
+  - V2RayAggregator-015-AE-151.241.19.29-0138 | 102.116MB
+  - V2RayAggregator-016-🇬🇧GB-82.38.31.191-0142 | 101.002MB
+  - V2RayAggregator-017-🇳🇱NL-193.29.139.198-0146 | 100.563MB
+  - V2RayAggregator-018-🇬🇧GB-82.38.31.184-0195 | 100.302MB
+  - V2RayAggregator-019-🇬🇧GB-82.38.31.213-0161 | 100.302MB
+  - V2RayAggregator-020-🇳🇱NL-108.181.124.226-0193 | 100.085MB
+  - V2RayAggregator-021-🇬🇧GB-82.38.31.194-0141 | 99.526MB
+  - V2RayAggregator-022-🇬🇧GB-82.38.31.206-0139 | 98.719MB
+  - V2RayAggregator-023-🇬🇧GB-82.38.31.216-0186 | 98.635MB
+  - V2RayAggregator-024-🇳🇱NL-193.29.139.168-0147 | 98.342MB
+  - V2RayAggregator-025-🇬🇧GB-82.38.31.210-0179 | 97.926MB
   - BarabamaV2ray-003-🇨🇦CA加拿大丨yoyapai.com
   - BarabamaV2ray-044-🇭🇰HK香港丨yoyapai.com
   - BarabamaV2ray-074-🇹🇼TW台湾丨yoyapai.com (3)
-  - BarabamaV2ray-076-🇸🇬SG新加坡丨yoyapai.com
-  - BarabamaV2ray-099-❓未知丨yoyapai.com (38)
   - BarabamaV2ray-100-🇳🇱NL荷兰丨yoyapai.com (5)
   - BarabamaV2ray-101-🇳🇱NL荷兰丨yoyapai.com (6)
   - BarabamaV2ray-102-❓未知丨yoyapai.com (39)
@@ -5159,6 +5112,8 @@ proxy-groups:
   - BarabamaV2ray-112-🇨🇭CH瑞士丨yoyapai.com (2)
   - BarabamaV2ray-113-🇱🇹LT立陶宛丨yoyapai.com (3)
   - BarabamaV2ray-114-🇺🇸US美國丨yoyapai.com (6)
+  - BarabamaV2ray-115-🇺🇸US美國丨yoyapai.com (7)
+  - BarabamaV2ray-116-🇺🇸US美國丨yoyapai.com (8)
   - Xrayfree-001-èŠ‚ç‚¹æ—¥æœŸï¼š2026-12-13
   - Xrayfree-012-DEã€�é«˜é€ŸèŠ‚ç‚¹ï¼šhttps://vip.a3f.xyzã€‘11
   - Xrayfree-013-AUã€�é«˜é€ŸèŠ‚ç‚¹ï¼šhttps://vip.a3f.xyzã€‘12
@@ -5171,16 +5126,16 @@ proxy-groups:
   - Xrayfree-020-FIã€�é«˜é€ŸèŠ‚ç‚¹ï¼šhttps://vip.a3f.xyzã€‘19
   - Xrayfree-021-RUã€�é«˜é€ŸèŠ‚ç‚¹ï¼šhttps://vip.a3f.xyzã€‘20
   - Xrayfree-022-NLã€�é«˜é€ŸèŠ‚ç‚¹ï¼šhttps://vip.a3f.xyzã€‘21
-  - Zhuhai-001-DE - zhuhai.uk
-  - Zhuhai-002-SA - zhuhai.uk
-  - Zhuhai-003-IL - zhuhai.uk
-  - Zhuhai-004-FR - zhuhai.uk
-  - Zhuhai-005-KR - zhuhai.uk
-  - Zhuhai-006-DE - zhuhai.uk 02
-  - Zhuhai-007-HK - zhuhai.uk
-  - Zhuhai-008-US - zhuhai.uk
-  - Zhuhai-009-US - zhuhai.uk 02
-  - Zhuhai-010-JP - zhuhai.uk
+  - Zhuhai-001-NG - zhuhai.uk
+  - Zhuhai-002-US - zhuhai.uk
+  - Zhuhai-003-US - zhuhai.uk 02
+  - Zhuhai-004-US - zhuhai.uk 03
+  - Zhuhai-005-US - zhuhai.uk 04
+  - Zhuhai-006-US - zhuhai.uk 05
+  - Zhuhai-007-US - zhuhai.uk 06
+  - Zhuhai-008-US - zhuhai.uk 07
+  - Zhuhai-009-US - zhuhai.uk 08
+  - Zhuhai-010-US - zhuhai.uk 09
   - Passcro-001-BE_speednode_0001
   - Passcro-002-BR_speednode_0002
   - Passcro-003-DE_speednode_0003
@@ -5206,8 +5161,8 @@ proxy-groups:
   - Ripaojiedian-007-🇯🇵 日本4|@ripaojiedian
   - Marshall-001-nl|e1f5|puddincat07@Telegram
   - Marshall-002-nl|b8af|puddincat07@Telegram
+  - Marshall-003-nl|f92b|puddincat07@Telegram
+  - Marshall-004-nl|2d27|puddincat07@Telegram
   - Marshall-005-nl|8e6f|puddincat07@Telegram
-  - Marshall-006-nl|bc46|puddincat07@Telegram
-  - Marshall-007-nl|6a01|puddincat07@Telegram
 rules:
 - MATCH,PROXY
